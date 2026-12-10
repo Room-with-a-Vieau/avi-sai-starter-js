@@ -110,6 +110,8 @@ components:
       - "Isaca"
       - "IsacaIcons"
       - "IsacaRows"
+      - "IsacaSlate"
+      - "IsacaDomains"
   templates:
     datasource:
       name: "Card Grid"

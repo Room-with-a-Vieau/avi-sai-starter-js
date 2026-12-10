@@ -144,3 +144,130 @@
     }
   }
 }
+
+/* domains look (CISA "What is the CISA difference?"): side card + icon link list + two buttons */
+.card-grid.card-grid--domains {
+  padding: 48px 0 64px;
+
+  .card-grid__intro {
+    max-width: 950px;
+    margin: 0 auto 48px;
+    text-align: center;
+  }
+
+  .card-grid__split {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+
+  .card-grid__aside {
+    background: #f6f7f8;
+    padding: 16px 32px 48px;
+    text-align: center;
+    min-height: 600px;
+  }
+
+  .card-grid__aside-title,
+  .card-grid__list-title {
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 24px;
+    line-height: 30px;
+    font-weight: 700;
+    color: #323e48;
+    margin: 0 0 32px;
+  }
+
+  .card-grid__list-title {
+    text-align: left;
+  }
+
+  .card-grid__stat {
+    margin-bottom: 32px;
+  }
+
+  .card-grid__stat-value {
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-size: 52px;
+    line-height: 65px;
+    font-weight: 700;
+    color: #1d2d5c;
+    margin: 0;
+  }
+
+  .card-grid__stat-label {
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 300;
+    text-transform: uppercase;
+    color: #606e7c;
+    margin: 0;
+  }
+
+  .card-grid__aside-image {
+    display: block;
+    width: 160px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .card-grid__items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px 24px;
+    margin-bottom: 64px;
+  }
+
+  .card-grid__domain {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .card-grid__domain-icon {
+    width: 86px;
+    height: 70px;
+    object-fit: contain;
+    flex: none;
+  }
+
+  .card-grid__domain-link {
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 700;
+    color: #07649d;
+    text-decoration: none;
+    max-width: 282px;
+
+    &::after {
+      content: ' >';
+    }
+  }
+
+  .card-grid__actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .isaca-btn--solid {
+    background: #606e7c;
+    border: 1px solid #606e7c;
+    color: #ffffff;
+  }
+
+  .isaca-btn--outline {
+    background: transparent;
+    border: 1px solid #606e7c;
+    color: #606e7c;
+  }
+
+  @media (max-width: 991px) {
+    .card-grid__split,
+    .card-grid__items {
+      grid-template-columns: 1fr;
+    }
+  }
+}

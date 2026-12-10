@@ -1,0 +1,53 @@
+// The prospect's header: logo row (88px, white), then the main navigation as its own full-width grey bar
+// (56px, links padded 0 20px). The generated header partial (variants/header/_isaca.scss) puts the navigation
+// beside the logo with no spacing; this lays it out as measured on the live site. Desktop only; mobile keeps the menu.
+@media (min-width: 992px) {
+  .component.header.variant-isaca {
+    border-bottom: 0;
+
+    .container > .row {
+      flex-wrap: wrap;
+      min-height: 0;
+    }
+
+    .container > .row > .col-auto {
+      min-height: 88px;
+      display: flex;
+      align-items: center;
+    }
+
+    .container > .row > .col {
+      flex: 0 0 100%;
+      max-width: 100%;
+      position: relative;
+
+      // full-bleed grey band behind the navigation, as wide as the window
+      &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 100vw;
+        transform: translateX(-50%);
+        background: #f6f7f8;
+      }
+    }
+
+    .component.navigation.variant-isaca {
+      position: relative;
+      background: transparent;
+      min-height: 56px;
+
+      nav > ul {
+        padding-left: 32px;
+      }
+
+      .navigation-title a {
+        display: block;
+        padding: 0 20px;
+        line-height: 56px;
+      }
+    }
+  }
+}

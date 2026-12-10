@@ -67,7 +67,7 @@ export const Default = (props: CarouselComponentProps): JSX.Element => {
                 playsInline
                 poster={item.fields.Image?.value?.src}
               >
-                <source src={item.fields.Video.value.src} type="video/webm" />
+                <source src={item.fields.Video.value.src} />
               </video>
             ) : (
               <NextImage
@@ -200,7 +200,7 @@ export const Isaca = (props: CarouselComponentProps): JSX.Element => {
                 playsInline
                 poster={item.fields?.Image?.value?.src}
               >
-                <source src={item.fields.Video.value.src} type="video/webm" />
+                <source src={item.fields.Video.value.src} />
               </video>
             ) : (
               (item.fields?.Image?.value?.src || isEditing) && (
@@ -253,7 +253,9 @@ export const Isaca = (props: CarouselComponentProps): JSX.Element => {
             <button
               type="button"
               className="isaca-carousel__pause"
-              aria-label={paused ? 'Play' : 'Pause'}
+              // the prospect's label for this control; aria-pressed says whether autoplay is running
+              aria-label="Play or Pause Carousel"
+              aria-pressed={!paused}
               onClick={() => setPaused((p) => !p)}
             >
               {paused ? (
