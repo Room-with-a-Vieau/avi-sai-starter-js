@@ -1,0 +1,23 @@
+{
+  "source": "Demo feed standing in for the ISACA events API (CoreAPI). Content copied from isaca.org/training-and-events/conferences.",
+  "items": [
+    {
+      "id": "student-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Virtual Student Summit",
+      "summary": "Start your IS/IT journey in this free ISACA virtual event for students.",
+      "dates": "25–26 February 2027",
+      "image": "/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences/student-summit"
+    },
+    {
+      "id": "north-america-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 North America Conference",
+      "summary": "Join the digital trust community in Chicago for ISACA's premier North America conference.",
+      "dates": "5–7 May 2027",
+      "image": "/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences/isaca-north-america-conference"
+    }
+  ]
+}

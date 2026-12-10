@@ -1,0 +1,518 @@
+// New components built for this demo: BadgeGrid, CardGrid, VideoFeature, ConferenceFeed.
+// Default looks use the theme variables; the --isaca modifiers carry the measured ISACA look.
+
+.badge-grid,
+.card-grid,
+.conference-feed {
+  padding: 3rem 0;
+
+  &__intro,
+  .conference-feed__title,
+  .conference-feed__text {
+    text-align: center;
+    max-width: 60rem;
+    margin: 0 auto 2rem;
+  }
+
+  &__title,
+  .conference-feed__title {
+    font-size: 2.125rem;
+    font-weight: 700;
+    color: var(--text-body);
+    margin-bottom: 1rem;
+  }
+}
+
+/* Badge Grid */
+.badge-grid {
+  &__items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    height: 100%;
+    padding: 1.5rem 1rem;
+    background: var(--bg-main-alt);
+    border-radius: var(--roundness);
+    text-decoration: none;
+    color: var(--text-body);
+    text-align: center;
+    transition: box-shadow 0.2s ease;
+
+    &:hover {
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      color: var(--text-colored);
+    }
+  }
+
+  &__media img {
+    width: 7.5rem;
+    height: 7.5rem;
+    object-fit: contain;
+  }
+
+  &__label {
+    font-weight: 500;
+  }
+
+  &--icon-list {
+    .badge-grid__items {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem 3rem;
+      max-width: 45rem;
+      margin: 0 auto;
+
+      @include respond-to(mobile-large) {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .badge-grid__card {
+      flex-direction: row;
+      justify-content: flex-start;
+      padding: 0.25rem 0;
+      background: none;
+      text-align: left;
+
+      &:hover {
+        box-shadow: none;
+        text-decoration: underline;
+      }
+    }
+
+    .badge-grid__media img {
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+  }
+}
+
+/* Card Grid */
+.card-grid {
+  &__items {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    @include respond-to(mobile-large) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include respond-to(mobile) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-body);
+    border: 1px solid var(--border-color);
+    border-radius: var(--roundness);
+    overflow: hidden;
+  }
+
+  &__media img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 1.25rem 1.25rem;
+    flex: 1;
+  }
+
+  &__eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-colored);
+  }
+
+  &__card-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--text-body);
+  }
+
+  &__card-text {
+    font-size: 0.9375rem;
+    color: var(--text-body);
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__link {
+    margin-top: auto;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text-colored);
+  }
+
+  &__pager {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+  }
+
+  &__page {
+    min-width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid var(--border-color);
+    background: var(--bg-body);
+    color: var(--text-body);
+    border-radius: var(--roundness);
+    cursor: pointer;
+
+    &.is-active {
+      background: var(--bg-saturated);
+      border-color: var(--bg-saturated);
+      color: var(--text-body-inverted);
+    }
+  }
+
+  &--icons {
+    .card-grid__items {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+
+      @include respond-to(mobile-large) {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card-grid__card {
+      border: 0;
+      text-align: center;
+      align-items: center;
+    }
+
+    .card-grid__media img {
+      aspect-ratio: auto;
+      width: auto;
+      height: 7rem;
+      object-fit: contain;
+      margin: 0 auto;
+    }
+
+    .card-grid__body {
+      align-items: center;
+    }
+  }
+
+  &--rows {
+    .card-grid__items {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+
+      @include respond-to(mobile-large) {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card-grid__card {
+      flex-direction: row;
+      border: 0;
+      gap: 1.5rem;
+    }
+
+    .card-grid__media {
+      flex: 0 0 40%;
+
+      img {
+        height: 100%;
+        aspect-ratio: auto;
+      }
+    }
+
+    .card-grid__body {
+      padding: 0;
+    }
+
+    .card-grid__button {
+      align-self: flex-start;
+      margin-top: auto;
+    }
+  }
+}
+
+/* Video Feature */
+.video-feature {
+  padding: 3rem 0;
+  background: var(--bg-main-alt);
+
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 3rem;
+    align-items: center;
+
+    @include respond-to(mobile-large) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  &__button {
+    margin-top: 1.5rem;
+    display: inline-block;
+  }
+
+  &__media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--roundness);
+    overflow: hidden;
+    background: #000;
+  }
+
+  &__poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  &__play {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+  }
+
+  &__poster:hover &__play {
+    transform: scale(1.08);
+  }
+
+  &__player {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  &__edit-video {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* Conference Feed */
+.conference-feed {
+  &__note,
+  &__empty {
+    text-align: center;
+    font-size: 0.875rem;
+    opacity: 0.8;
+  }
+
+  &__items {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    max-width: 60rem;
+    margin: 0 auto;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--text-body);
+    background: var(--bg-body);
+    border-radius: var(--roundness);
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+    &:hover {
+      color: var(--text-colored);
+    }
+  }
+
+  &__media img {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    display: block;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.25rem;
+  }
+
+  &__eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-colored);
+  }
+
+  &__card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  &__dates {
+    font-weight: 500;
+    color: var(--text-colored);
+  }
+}
+
+/* ISACA looks (measured on isaca.org) */
+.site-isaca {
+  .badge-grid--isaca,
+  .card-grid--isaca,
+  .conference-feed--isaca {
+    font-family: 'Roboto', Arial, sans-serif;
+    padding: 3rem 0;
+
+    .badge-grid__title,
+    .card-grid__title,
+    .conference-feed__title {
+      font-size: 34px;
+      font-weight: 700;
+      color: #323e48;
+    }
+  }
+
+  .badge-grid--isaca.badge-grid--tiles .badge-grid__card {
+    background: #f6f7f8;
+    border-radius: 4px;
+  }
+
+  .badge-grid--isaca.badge-grid--icon-list .badge-grid__label {
+    color: #07649d;
+    font-weight: 400;
+  }
+
+  .card-grid--isaca {
+    .card-grid__card {
+      border-radius: 4px;
+      border-color: #e5e7eb;
+    }
+
+    .card-grid__eyebrow {
+      color: #606e7c;
+    }
+
+    .card-grid__card-title {
+      color: #1d2d5c;
+    }
+
+    .card-grid__link {
+      color: #606e7c;
+    }
+
+    .card-grid__page.is-active {
+      background: #1d2d5c;
+      border-color: #1d2d5c;
+    }
+
+    &.card-grid--rows .card-grid__button {
+      background: #606e7c;
+      color: #fff;
+      border-radius: 0;
+      text-transform: uppercase;
+    }
+  }
+
+  .video-feature--isaca {
+    background: #1d2d5c;
+    color: #fff;
+    padding: 3rem 0;
+
+    .video-feature__title {
+      font-size: 30px;
+      font-weight: 300;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .video-feature__text {
+      color: #fff;
+    }
+
+    .video-feature__button {
+      background: #fff;
+      color: #1d2d5c;
+      border-radius: 0;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+  }
+
+  .conference-feed--isaca .conference-feed__card {
+    border-radius: 4px;
+  }
+}
+
+// Whole-card link (a card whose link has no text): the title link stretches over the card.
+.card-grid__card--linked {
+  position: relative;
+
+  .card-grid__card-link {
+    color: inherit;
+    text-decoration: none;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+    }
+  }
+
+  &:hover .card-grid__card-title {
+    text-decoration: underline;
+  }
+}
+
+/* the feed card's link fills the card (the card keeps the frame) */
+.conference-feed__link {
+  display: flex;
+  flex-direction: inherit;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}

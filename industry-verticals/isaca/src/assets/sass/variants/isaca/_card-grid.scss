@@ -1,0 +1,140 @@
+/* ISACA Card Grid looks (measured: section 48/80 padding, centered 34/700 heading, 25/300 intro, cards borderless,
+   image radius 4, label 18/300 slate, title 24/700 ink, text 20/300) */
+.site-isaca .card-grid.card-grid--isaca {
+  --v-heading: #323e48;
+  --v-text: #323e48;
+  --v-label: #606e7c;
+  padding: 48px 0 80px;
+
+  .container {
+    max-width: 1206px;
+  }
+
+  .card-grid__intro {
+    max-width: 950px;
+    margin: 0 auto 64px;
+    text-align: center;
+  }
+
+  .card-grid__title {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 42.5px;
+    color: var(--v-heading);
+    margin: 0 0 16px;
+  }
+
+  .card-grid__text,
+  .card-grid__text p {
+    font-size: 25px;
+    font-weight: 300;
+    line-height: 34px;
+    color: var(--v-text);
+  }
+
+  .card-grid__items {
+    gap: 32px;
+  }
+
+  .card-grid__card {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    overflow: visible;
+  }
+
+  .card-grid__media img {
+    border-radius: 4px;
+    aspect-ratio: 1 / 1;
+  }
+
+  .card-grid__body {
+    padding: 12px 0 0;
+    gap: 4px;
+  }
+
+  .card-grid__eyebrow {
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--v-label);
+  }
+
+  .card-grid__card-title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px;
+    color: var(--v-heading);
+    margin-bottom: 12px;
+  }
+
+  .card-grid__card-text,
+  .card-grid__card-text p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 27px;
+    color: var(--v-text);
+  }
+
+  .card-grid__link {
+    @extend .isaca-more;
+    margin-top: 16px;
+  }
+
+  .card-grid__page {
+    border-radius: 50%;
+    border: 0;
+    background: transparent;
+    font-weight: 700;
+
+    &.is-active {
+      background: #606e7c;
+      color: #ffffff;
+    }
+  }
+
+  // slate band: three photo cards, white type, text link
+  &.card-grid--slate {
+    --v-heading: #ffffff;
+    --v-text: #ffffff;
+    --v-more: #ffffff;
+    background: #52606d;
+    padding: 48px 0 96px;
+
+    .card-grid__items {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 80px;
+
+      @media (max-width: 991px) {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    .card-grid__card-title {
+      margin-bottom: 4px;
+    }
+  }
+
+  &.card-grid--icons {
+    .card-grid__media img {
+      aspect-ratio: auto;
+      border-radius: 0;
+    }
+
+    .card-grid__card-title {
+      color: #1d2d5c;
+    }
+  }
+
+  &.card-grid--rows {
+    .card-grid__media img {
+      aspect-ratio: auto;
+    }
+
+    .card-grid__button {
+      @extend .isaca-btn;
+    }
+  }
+}

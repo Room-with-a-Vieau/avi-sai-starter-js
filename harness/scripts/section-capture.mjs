@@ -200,7 +200,7 @@ if (flags.compare && result) {
     const open = result.sections.filter((d) => !used.has(d.index) && d.index !== demoBands.footerIdx);
     let D = (R.heading?.text && (open.filter((d) => norm(d.heading?.text) === norm(R.heading.text)).sort((a, b) => likeR(a) - likeR(b))[0]
       ?? open.filter((d) => headingsOf(d).has(norm(R.heading.text))).sort((a, b) => likeR(a) - likeR(b))[0]))
-      ?? (R.heading?.text ? null : (open.find((d) => d.index === R.index && d.kind === R.kind)
+      ?? (R.heading?.text ? null : ((![...droppedHere].some((i) => i < Number(R.index)) ? open.find((d) => d.index === R.index && d.kind === R.kind) : undefined)
         // the built page can count its header bands differently (eyebrow, menu, breadcrumb), which shifts every index: then take the next
         // unpaired heading-less band of the same kind between the last pair and the built band of the next titled live band (so it stays
         // in its own gap). It is still compared band against band below.

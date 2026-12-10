@@ -1,0 +1,48 @@
+client:
+  name: "ISACA"
+  sourceUrl: "https://www.isaca.org"
+  extractedAt: "2026-12-09"
+  extractedBy: "site-scraper.mjs + header-styles.mjs + ISACA Brand Book.pdf"
+colors:
+  primary: "#1d2d5c"            # ISACA Dark Blue (brand book primary)
+  primaryForeground: "#ffffff"
+  secondary: "#07649d"          # ISACA Medium Blue (eyebrow bar, measured)
+  secondaryForeground: "#ffffff"
+  accent: "#00a4e4"             # ISACA Blue
+  accentForeground: "#ffffff"
+  background: "#ffffff"
+  foreground: "#323e48"         # Grey 9, measured body text
+  muted: "#f6f7f8"              # Grey 1, card / band background
+  mutedForeground: "#52606d"    # Grey 7
+  headerBackground: "#ffffff"
+  headerForeground: "#3f4b59"   # measured nav links
+  footerBackground: "#1c2534"   # measured
+  footerForeground: "#9aa5b1"   # measured
+  border: "#e5e7eb"
+  ring: "#00a4e4"
+  extra: ["green #6cb33f", "teal #36ac91", "light blue #e7f0f5"]
+typography:
+  headingFamily: "Roboto"
+  headingWeight: "700 (h1 300)"
+  bodyFamily: "Roboto, Arial, sans-serif"
+  bodyWeight: "400"
+  monoFamily: ""
+  googleFontsUrl: "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+  scale: { hero: "52px", h1: "52px", h2: "34px", h3: "24px", body: "18px", small: "14px" }
+  headingTransform: "none"
+  letterSpacing: "normal"
+  lineHeight: "1.25"
+spacing: { density: "airy", sectionGap: "80px", containerMaxWidth: "1200px", containerPadding: "24px" }
+shape: { borderRadius: "4px", buttonRadius: "0px", cardRadius: "4px", imageRadius: "0px", shadowStyle: "none", borderStyle: "1px light grey" }
+tone:
+  overall: "Trusted, professional, career-focused"
+  colorMode: "light"
+  contrast: "high"
+  imagery: "Professionals at work, technology visuals, credential badges"
+  heroStyle: "Full-width photo or dark gradient slider, light-weight white headline, outlined white button"
+  cardStyle: "Flat photo cards, small grey type label, bold title, grey excerpt"
+  navStyle: "Blue utility bar above a white header with grey menu links"
+extraction:
+  confidence: "high"
+  method: "Computed styles from isaca.org plus the brand book palette and typefaces"
+  notes: ["Roboto is ISACA's primary typeface (brand book) and is on Google Fonts, so no substitute is needed"]

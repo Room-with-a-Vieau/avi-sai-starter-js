@@ -1,0 +1,210 @@
+/* ISACA Stats Counter, Rich Text, Features and Four Column CTA looks (measured) */
+.stats-counter.isaca-stats {
+  padding: 48px 0 82px;
+  font-family: 'Roboto', Arial, sans-serif;
+
+  .isaca-stats__intro {
+    max-width: 950px;
+    margin: 0 auto 64px;
+    text-align: center;
+  }
+
+  .isaca-stats__heading {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 42.5px;
+    color: #323e48;
+    margin: 0 0 16px;
+  }
+
+  .isaca-stats__text,
+  .isaca-stats__text p {
+    font-size: 25px;
+    font-weight: 300;
+    line-height: 34px;
+    color: #323e48;
+  }
+
+  .isaca-stats__row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 80px;
+    max-width: 1158px;
+    margin: 0 auto;
+
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  .isaca-stats__item {
+    text-align: center;
+  }
+
+  .isaca-stats__value {
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 65px;
+    color: #2e957d;
+    margin: 0 0 8px;
+  }
+
+  .isaca-stats__caption {
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 22.5px;
+    text-transform: uppercase;
+    color: #606e7c;
+    margin: 0;
+  }
+}
+
+.rich-text.isaca-richtext {
+  padding: 8px 0 5px;
+  text-align: center;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #323e48;
+
+  h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 38px;
+    color: #323e48;
+    margin: 0;
+  }
+
+  p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 27px;
+  }
+
+  // a one-line label band (the prospect's "ISACA CERTIFICATIONS"): Roboto Condensed 30/300 uppercase
+  .container > div > p:only-child,
+  .container > p:only-child {
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-size: 30px;
+    line-height: 38px;
+    text-transform: uppercase;
+    margin: 0;
+  }
+}
+
+.features.isaca-features {
+  --v-more: #606e7c;
+  padding: 80px 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #323e48;
+
+  &.bg-grey,
+  .bg-grey & {
+    background: #f6f7f8;
+  }
+
+  .isaca-features__grid {
+    display: grid;
+    grid-template-columns: 192px minmax(0, 1fr);
+    gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .isaca-features__icon img {
+    width: 192px;
+    height: auto;
+  }
+
+  .isaca-features__heading {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px;
+    color: #323e48;
+    margin: 0 0 16px;
+  }
+
+  .isaca-features__text,
+  .isaca-features__text p,
+  .isaca-features__text li,
+  .isaca-features__col-text {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 27px;
+    color: #323e48;
+  }
+
+  .isaca-features__cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+    margin-top: 40px;
+
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .isaca-features__link {
+    display: inline-block;
+    margin-top: 16px;
+  }
+}
+
+.four-column-cta.isaca-fourcol {
+  --v-more: #606e7c;
+  padding: 80px 0;
+  font-family: 'Roboto', Arial, sans-serif;
+
+  &.isaca-fourcol--grey {
+    background: #f6f7f8;
+  }
+
+  .isaca-fourcol__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 64px 48px;
+    max-width: 1190px;
+    margin: 0 auto;
+
+    @media (max-width: 991px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .isaca-fourcol__item {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+
+    @media (max-width: 575px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .isaca-fourcol__icon img {
+    width: 230px;
+    height: auto;
+  }
+
+  .isaca-fourcol__title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px;
+    color: #323e48;
+    margin: 0 0 16px;
+  }
+
+  .isaca-fourcol__text {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 27px;
+    color: #323e48;
+    margin: 0 0 16px;
+  }
+}

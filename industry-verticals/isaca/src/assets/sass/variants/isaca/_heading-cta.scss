@@ -1,0 +1,205 @@
+/* ISACA Heading CTA looks */
+.heading-cta.isaca-hcta,
+.features.isaca-hcta {
+  --v-heading: #323e48;
+  --v-text: #323e48;
+  --v-btn-bg: #606e7c;
+  --v-btn-text: #ffffff;
+  padding: 48px 0 80px;
+  background: #ffffff;
+  font-family: 'Roboto', Arial, sans-serif;
+
+  .isaca-hcta__inner {
+    max-width: 950px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .isaca-hcta__heading {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 42.5px;
+    color: var(--v-heading);
+    margin: 0 0 16px;
+  }
+
+  .isaca-hcta__text {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 27px;
+    color: var(--v-text);
+    margin: 0 0 24px;
+  }
+
+  .isaca-hcta__action {
+    margin-top: 8px;
+  }
+
+  // a heading-only band ("Featured Resources") keeps the live tight spacing
+  .isaca-hcta__copy:only-child .isaca-hcta__heading:only-child {
+    margin: 0;
+  }
+
+  &.isaca-hcta--gradient {
+    --v-heading: #ffffff;
+    --v-text: #ffffff;
+    --v-btn-bg: #ffffff;
+    --v-btn-text: #1d2d5c;
+    background: var(--isaca-gradient);
+
+    .isaca-hcta__text {
+      font-size: 25px;
+      line-height: 34px;
+    }
+  }
+
+  &.isaca-hcta--dark {
+    --v-heading: #ffffff;
+    --v-text: #ffffff;
+    --v-btn-bg: transparent;
+    --v-btn-text: #ffffff;
+    --v-btn-border: #ffffff;
+    background: #1d2d5c;
+    padding: 48px 0 72px;
+
+    .isaca-hcta__inner {
+      max-width: 1135px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 48px;
+      text-align: left;
+    }
+
+    .isaca-hcta__copy:only-child {
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .isaca-hcta__heading {
+      font-size: 24px;
+      line-height: 30px;
+      margin-bottom: 8px;
+    }
+
+    .isaca-hcta__text {
+      margin: 0;
+    }
+
+    .isaca-hcta__action {
+      margin: 0;
+      flex: 0 0 auto;
+    }
+
+    @media (max-width: 767px) {
+      .isaca-hcta__inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  }
+
+  // boxed prompt / notice: icon column + light body, 1px border in the column colour
+  &.isaca-hcta--prompt,
+  &.isaca-hcta--notice {
+    --v-col: #07649d;
+    --v-box-bg: #f4f7fa;
+    --v-heading: #52606d;
+    padding: 66px 0 68px;
+
+    .isaca-hcta__box {
+      display: flex;
+      max-width: 1206px;
+      margin: 0 auto;
+      border: 1px solid var(--v-col);
+      background: var(--v-box-bg);
+    }
+
+    .isaca-hcta__icon {
+      flex: 0 0 146px;
+      background: var(--v-col);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      span {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: #ffffff;
+        color: var(--v-col);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    .isaca-hcta__body {
+      padding: 18px 24px 24px;
+    }
+
+    .isaca-hcta__heading {
+      font-size: 24px;
+      line-height: 30px;
+      margin-bottom: 16px;
+    }
+
+    .isaca-hcta__text {
+      margin-bottom: 12px;
+    }
+
+    .isaca-hcta__icon img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .isaca-hcta__more {
+      @extend .isaca-more;
+      --v-more: #07649d;
+    }
+  }
+
+  &.isaca-hcta--notice {
+    --v-col: #1d2d5c;
+    --v-box-bg: #f3f4f6;
+    padding: 66px 0 82px;
+  }
+
+  // step bar
+  &.isaca-hcta--tabs {
+    padding: 0;
+    background: #52606d;
+
+    .isaca-hcta__tabs {
+      display: flex;
+      max-width: 1104px;
+      margin: 0 auto;
+    }
+
+    .isaca-hcta__tab {
+      flex: 1 1 0;
+      padding: 30px 16px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 30px;
+      color: #ffffff;
+      text-decoration: none;
+
+      &.is-active {
+        background: #f6f7f8;
+        color: #323e48;
+      }
+    }
+  }
+}
+
+/* second text link under the heading (derived template HeadingCtaIsaca) */
+.heading-cta.isaca-hcta .isaca-hcta__link2 {
+  display: inline-block;
+  margin-top: 24px;
+}
+
+.heading-cta.isaca-hcta--dark .isaca-hcta__link2 {
+  --v-more: #ffffff;
+}
