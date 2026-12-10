@@ -129,6 +129,12 @@
   }
 
   &.card-grid--rows {
+    .card-grid__card--tinted {
+      background: #f6f7f8;
+      border-radius: 4px;
+      padding: 16px;
+    }
+
     .card-grid__media img {
       aspect-ratio: auto;
     }

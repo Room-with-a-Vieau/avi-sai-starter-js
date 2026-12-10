@@ -131,7 +131,7 @@ const IsacaFeatureBox = ({ props, look }: { props: FeaturesProps; look: 'prompt'
           <div className="isaca-hcta__body">
             {show(f?.Eyebrow) && <Text tag="h2" className="isaca-hcta__heading" field={f?.Eyebrow} />}
             {show(f?.Text) && <RichText className="isaca-hcta__text" field={f?.Text} />}
-            {(f?.Link?.value?.href || isEditing) && <Link field={f?.Link} className="isaca-hcta__more" />}
+            {(f?.Link?.value?.href || isEditing) && <Link field={f?.Link} className="isaca-more isaca-prompt-link" />}
           </div>
         </div>
       </div>

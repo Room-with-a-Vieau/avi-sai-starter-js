@@ -191,14 +191,27 @@ export const Isaca = (props: CarouselComponentProps): JSX.Element => {
             className={`isaca-carousel__slide ${i === index ? 'is-active' : ''}`}
             aria-hidden={i !== index}
           >
-            {(item.fields?.Image?.value?.src || isEditing) && (
-              <NextImage
-                field={item.fields?.Image}
+            {!isEditing && item.fields?.Video?.value?.src ? (
+              <video
                 className="isaca-carousel__image"
-                width={1920}
-                height={500}
-                priority={i === 0}
-              />
+                autoPlay
+                loop
+                muted
+                playsInline
+                poster={item.fields?.Image?.value?.src}
+              >
+                <source src={item.fields.Video.value.src} type="video/webm" />
+              </video>
+            ) : (
+              (item.fields?.Image?.value?.src || isEditing) && (
+                <NextImage
+                  field={item.fields?.Image}
+                  className="isaca-carousel__image"
+                  width={1920}
+                  height={500}
+                  priority={i === 0}
+                />
+              )
             )}
             <div className="container isaca-carousel__content">
               {crumbs.length > 0 && (

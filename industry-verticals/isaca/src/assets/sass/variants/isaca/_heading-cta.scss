@@ -153,7 +153,8 @@
       height: 50px;
     }
 
-    .isaca-hcta__more {
+    .isaca-hcta__more,
+    .isaca-prompt-link {
       @extend .isaca-more;
       --v-more: #07649d;
     }
@@ -176,7 +177,8 @@
       margin: 0 auto;
     }
 
-    .isaca-hcta__tab {
+    .isaca-hcta__tab,
+    .isaca-tab {
       flex: 1 1 0;
       padding: 30px 16px;
       text-align: center;

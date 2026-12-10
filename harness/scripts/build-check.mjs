@@ -32,7 +32,8 @@ if (flags.staged) {
     .filter(({ st, m: [, , rest] }) => !GENERATED.test(rest) && !(st === "D" && !/^src\//.test(rest)))
     .map(({ m }) => m)
     .filter(([, , rest]) => !/^docs\//.test(rest) && !/\.(md|png|jpe?g|gif|svg|webp|txt|ya?ml|json)$/i.test(rest) || /^(package\.json|tsconfig\.json)$/.test(rest));
-  apps = [...new Set(touched.map(([, app]) => app))];
+  // an app whose whole folder is being deleted has nothing left to build: skip it (a folder still on disk is always checked)
+  apps = [...new Set(touched.map(([, app]) => app))].filter((app) => existsSync(join(ROOT, "industry-verticals", app)));
   if (!apps.length) { console.log("build-check: no app code staged, nothing to build"); process.exit(0); }
 } else {
   if (!pos[0]) die("Usage: build-check.mjs <customer> [--if-changed] [--quick] | --staged [--quick]");

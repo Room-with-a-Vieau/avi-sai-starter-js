@@ -95,10 +95,11 @@ const CardGridView = ({
             const link = item.link?.jsonValue;
             // A link without text makes the whole card clickable (the title carries the link).
             const wholeCard = !isEditing && !!link?.value?.href && !link?.value?.text;
+            const tintedRow = look === 'rows' && (!link?.value?.href || (items.length >= 3 && items.length <= 5));
             return (
             <article
               key={item.id}
-              className={`card-grid__card ${wholeCard ? 'card-grid__card--linked' : ''}`}
+              className={`card-grid__card ${wholeCard ? 'card-grid__card--linked' : ''} ${tintedRow ? 'card-grid__card--tinted' : ''}`}
             >
               {(item.image?.jsonValue?.value?.src || isEditing) && (
                 <div className="card-grid__media">

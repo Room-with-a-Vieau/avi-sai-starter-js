@@ -200,7 +200,7 @@ const IsacaHeadingCta = ({ props, look }: { props: HeadingCtaProps; look: IsacaL
                   {label}
                 </Link>
               ) : (
-                <a key={label} href={`#${label.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`} className="isaca-hcta__tab">
+                <a key={label} href={`#${label.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`} className="isaca-tab">
                   {label}
                 </a>
               )
@@ -239,13 +239,16 @@ const IsacaHeadingCta = ({ props, look }: { props: HeadingCtaProps; look: IsacaL
           <div className="isaca-hcta__copy">
             {show(f?.Heading) && <Text tag="h2" className="isaca-hcta__heading" field={f?.Heading} />}
             {show(f?.Text) && <Text tag="p" className="isaca-hcta__text" field={f?.Text} />}
-            {hasLink2 && <Link field={link2} className="isaca-more isaca-hcta__link2" />}
           </div>
           {hasLink && (
             <div className="isaca-hcta__action">
-              <Link field={f?.Link} className="isaca-btn" />
+              <Link
+                field={f?.Link}
+                className={look === 'dark' && !f?.Heading?.value ? 'isaca-more' : 'isaca-btn'}
+              />
             </div>
           )}
+          {hasLink2 && <Link field={link2} className="isaca-more isaca-secondary-link" />}
         </div>
       </div>
     </div>

@@ -98,6 +98,13 @@
     }
   }
 
+  &.isaca-promo--banner-inverse {
+    .isaca-promo__frame {
+      background: #1d2d5c;
+      border-radius: 4px;
+    }
+  }
+
   &.isaca-promo--banner {
     --v-title: #323e48;
     --v-text: #323e48;
