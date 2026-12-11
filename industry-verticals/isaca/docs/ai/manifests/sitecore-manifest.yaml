@@ -268,6 +268,60 @@ components:
     pendingManual: []
   notes:
     - "New for this demo (fit: new), ISACA project layer."
+- name: "TrainingSearch"
+  kind: "simple"
+  category: "ISACA"
+  status: "complete"
+  createdAt: "2026-12-11T20:25:44.786Z"
+  updatedAt: "2026-12-11T20:25:44.786Z"
+  react:
+    filePath: "src/components/isaca/TrainingSearch.tsx"
+    componentMapKey: "TrainingSearch"
+    variants:
+      - "Default"
+      - "Isaca"
+  templates:
+    datasource:
+      name: "Training Search"
+      path: "/sitecore/templates/Project/ISACA/Components/Training Search"
+      itemId: "{933D27BC-9630-42AA-8200-2FD87E964893}"
+    folder:
+      name: "Training Search Folder"
+      path: "/sitecore/templates/Project/ISACA/Components/Training Search Folder"
+      itemId: "{0763F34B-36E7-4225-8827-A3CD3CDBCD1E}"
+    renderingParams:
+      name: "Conference Feed"
+      path: "/sitecore/templates/Project/ISACA/Rendering Parameters/Conference Feed"
+      itemId: "{913508B6-2807-44D5-88F4-B6DB1E9E55E6}"
+      baseTemplatesSet: true
+  datasourceFolder:
+    path: "/sitecore/content/ISACA/isaca/Data/Training Searches"
+    itemId: "{B429CA0E-328F-444C-9A6D-67D1F458C67A}"
+  rendering:
+    name: "Training Search"
+    path: "/sitecore/layout/Renderings/Project/ISACA/Training Search"
+    itemId: "{51A9310E-F8F2-4FD4-A0F5-F9820C655CD7}"
+    componentName: "TrainingSearch"
+    datasourceTemplatePath: "/sitecore/templates/Project/ISACA/Components/Training Search"
+    datasourceLocationQuery: "query:$site/*[@@name='Data']/*[@@templatename='Training Search Folder']|query:$sharedSites/*[@@name='Data']/*[@@templatename='Training Search Folder']"
+    parametersTemplateId: "{913508B6-2807-44D5-88F4-B6DB1E9E55E6}"
+    componentQuery: ""
+    addFieldEditorButton: "1"
+    registeredInAvailableRenderings: true
+  headlessVariants:
+    containerPath: "/sitecore/content/ISACA/isaca/Presentation/Headless Variants/Training Search"
+    containerId: "{C599E22C-D8B4-4538-A9A4-7D483450C9C6}"
+    variants:
+      - { name: "Default", itemId: "{D3CC1FE7-8479-49B0-9C89-85042C4B313C}" }
+      - { name: "Isaca", itemId: "{5F9C9891-174E-4744-9B17-B124F7488C05}" }
+  verification:
+    checkedAt: "2026-12-11T20:25:44.786Z"
+    passed:
+      - "Template fields (Title Single-Line Text, Text Rich Text, search Multi-Line Text), rendering datasource template and location read back"
+    failed: []
+    pendingManual: []
+  notes:
+    - "New for this demo (fit: new), ISACA project layer. SitecoreAI Search (m6): the search field holds the search source config (searchIndex, fieldsMapping). Reuses the ConferenceFeed rendering parameters template (no parameters of its own)."
 - name: "ArticleDetails"
   kind: "context-only"
   category: "Articles"

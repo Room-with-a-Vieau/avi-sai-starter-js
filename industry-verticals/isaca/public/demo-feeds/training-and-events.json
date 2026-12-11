@@ -1,0 +1,230 @@
+{
+  "source": "Demo feed standing in for the ISACA events and training API (CoreAPI), crawled by a SitecoreAI Search API crawler source. Conferences: from the conferences demo feed (its last 10 items are illustrative). Webinars, courses, recordings and resources: copied from the Featured Training and Events cards on isaca.org/training-and-events (the Self-paced / On demand / Ongoing date labels and the Introduction to AI for Auditors summary are illustrative). Training programs: the program cards on the same page.",
+  "items": [
+    {
+      "id": "student-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Virtual Student Summit",
+      "summary": "Start your IS/IT journey in this free ISACA virtual event for students.",
+      "dates": "25–26 February 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences/student-summit"
+    },
+    {
+      "id": "north-america-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 North America Conference",
+      "summary": "Join the digital trust community in Chicago for ISACA's premier North America conference.",
+      "dates": "5–7 May 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences/isaca-north-america-conference"
+    },
+    {
+      "id": "europe-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Europe Conference",
+      "summary": "Connect with digital trust professionals across Europe for sessions on audit, risk, security and governance.",
+      "dates": "14–16 April 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "digital-trust-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Digital Trust Summit",
+      "summary": "Explore how organisations build and measure digital trust across people, process and technology.",
+      "dates": "10–11 March 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "ai-governance-forum-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 AI Governance Forum",
+      "summary": "Practical guidance on governing, auditing and securing AI systems in the enterprise.",
+      "dates": "8 June 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "asia-pacific-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Asia-Pacific Conference",
+      "summary": "Regional insights and networking for IS/IT audit, risk and security leaders in Asia-Pacific.",
+      "dates": "22–24 June 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "cybersecurity-week-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Virtual Cybersecurity Week",
+      "summary": "A week of free virtual sessions on threat trends, controls and cyber resilience.",
+      "dates": "12–16 July 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "audit-leaders-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 IT Audit Leaders Forum",
+      "summary": "Senior IT audit leaders share how they plan, staff and report on technology audits.",
+      "dates": "9–10 September 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "privacy-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Privacy Summit",
+      "summary": "Data protection, privacy engineering and regulatory readiness for privacy professionals.",
+      "dates": "5 October 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "middle-east-africa-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Middle East and Africa Conference",
+      "summary": "Governance, risk and security sessions for the digital trust community in the region.",
+      "dates": "26–28 October 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "risk-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Virtual Risk Summit",
+      "summary": "Free virtual event on enterprise IT risk, quantification and emerging risk frameworks.",
+      "dates": "17 November 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "women-in-tech-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 SheLeadsTech Forum",
+      "summary": "Leadership, mentoring and career sessions supporting women in technology.",
+      "dates": "8 December 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "ai-audit-toolkit-webinar",
+      "type": "Webinar",
+      "title": "AI Audit Toolkit Assessment Methodology",
+      "summary": "This session provides attendees with an overview of how to optimize AI audits using a four-phased assessment methodology to effectively design and efficiently execute tests of controls.",
+      "dates": "15 December 2026",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-1.png",
+      "url": "https://www.isaca.org/store2/product/LMS-W121526"
+    },
+    {
+      "id": "intro-ai-for-auditors-course",
+      "type": "Book",
+      "title": "Introduction to AI for Auditors Online Course, 2nd Edition",
+      "summary": "A self-paced introduction to artificial intelligence for IT audit professionals.",
+      "dates": "Self-paced",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-2.png",
+      "url": "https://www.isaca.org/store2/product/LMS-IAIA2ED"
+    },
+    {
+      "id": "mentoring-tips-webinar",
+      "type": "Webinar",
+      "title": "Mentoring Tips for Existing and Aspiring Leaders",
+      "summary": "This session aims to help existing and aspiring leaders learn the skills necessary to excel as mentors to their direct reports and as mentees when working with their mentors.",
+      "dates": "10 February 2027",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-3.png",
+      "url": "https://www.isaca.org/store2/product/LMS-MW021027"
+    },
+    {
+      "id": "europe-2026-recordings-ai",
+      "type": "Session Recordings",
+      "title": "2026 Europe Session Recordings: AI",
+      "summary": "The ISACA 2026 Europe Session Recordings: Artificial Intelligence Package offers pertinent and valuable knowledge tailored to IT Audit, Security, and Risk professionals.",
+      "dates": "On demand",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-4.png",
+      "url": "https://www.isaca.org/store2/product/LMS-EU26AI"
+    },
+    {
+      "id": "virtual-conference-2025-apac",
+      "type": "Session Recordings",
+      "title": "2025 ISACA Virtual Conference: Asia-Pacific Collection",
+      "summary": "The ISACA Virtual Conference Asia-Pacific Collection Session Recordings Package offers pertinent and valuable knowledge tailored to IT Audit, Security, and Risk professionals.",
+      "dates": "On demand",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-5.png",
+      "url": "https://www.isaca.org/store2/product/LMS-VC25AP"
+    },
+    {
+      "id": "cybersecurity-vulnerability-course",
+      "type": "Online Course",
+      "title": "ISACA Cybersecurity: Vulnerability, Identification & Analysis Online Course",
+      "summary": "Guides learners through a thorough vulnerability analysis.",
+      "dates": "Self-paced",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-6.png",
+      "url": "https://www.isaca.org/store2/product/LMS-CVIA"
+    },
+    {
+      "id": "cybersecurity-pentest-course",
+      "type": "Online Course",
+      "title": "ISACA Cybersecurity: Penetration Testing Online Course",
+      "summary": "Guides learners through penetration testing and ethical hacking.",
+      "dates": "Self-paced",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-7.png",
+      "url": "https://www.isaca.org/store2/product/LMS-CPT"
+    },
+    {
+      "id": "ai-training-resources",
+      "type": "Resource",
+      "title": "Artificial Intelligence Training and Resources",
+      "summary": "Build AI skills at any level. Access articles, whitepapers, and publications. Explore new training courses and discover how to harness AI's power for success.",
+      "dates": "Ongoing",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/featured-8.png",
+      "url": "https://www.isaca.org/resources/artificial-intelligence"
+    },
+    {
+      "id": "in-person-training",
+      "type": "Training Program",
+      "title": "In-person training",
+      "summary": "Leverage knowledge gained at these unique training events taught by industry experts.",
+      "dates": "Ongoing",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/program-2.svg",
+      "url": "https://www.isaca.org/training-and-events/in-person-training"
+    },
+    {
+      "id": "online-training",
+      "type": "Training Program",
+      "title": "Online training",
+      "summary": "Learn at your own pace or experience valuable and timely education from anywhere.",
+      "dates": "Ongoing",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/program-3.svg",
+      "url": "https://www.isaca.org/training-and-events/online-training"
+    },
+    {
+      "id": "careers",
+      "type": "Training Program",
+      "title": "Careers",
+      "summary": "Set your own career path. Let ISACA's career tools help you along the way.",
+      "dates": "Ongoing",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/program-4.svg",
+      "url": "https://www.isaca.org/career-center"
+    },
+    {
+      "id": "accredited-partner-training",
+      "type": "Training Program",
+      "title": "Accredited partner training",
+      "summary": "Bring the power of a global learning organization to your training offerings.",
+      "dates": "Ongoing",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/program-5.svg",
+      "url": "https://www.isaca.org/training-and-events"
+    },
+    {
+      "id": "customized-training",
+      "type": "Training Program",
+      "title": "Customized training",
+      "summary": "Looking to train your team? We can customize virtual training and certification programs for every need.",
+      "dates": "Ongoing",
+      "image": "https://isaca-production.vercel.app/demo-feeds/training/program-6.svg",
+      "url": "https://www.isaca.org/training-and-events"
+    }
+  ]
+}

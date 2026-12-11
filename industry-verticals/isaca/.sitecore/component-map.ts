@@ -60,6 +60,7 @@ import * as Footer from 'src/components/navigation/Footer';
 import * as Eyebrow from 'src/components/navigation/Eyebrow';
 import * as Breadcrumb from 'src/components/navigation/Breadcrumb';
 import * as VideoFeature from 'src/components/isaca/VideoFeature';
+import * as TrainingSearch from 'src/components/isaca/TrainingSearch';
 import * as ConferenceFeed from 'src/components/isaca/ConferenceFeed';
 import * as CardGrid from 'src/components/isaca/CardGrid';
 import * as BadgeGrid from 'src/components/isaca/BadgeGrid';
@@ -122,6 +123,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Eyebrow', { ...Eyebrow, componentType: 'client' }],
   ['Breadcrumb', { ...Breadcrumb, componentType: 'client' }],
   ['VideoFeature', { ...VideoFeature, componentType: 'client' }],
+  ['TrainingSearch', { ...TrainingSearch, componentType: 'client' }],
   ['ConferenceFeed', { ...ConferenceFeed, componentType: 'client' }],
   ['CardGrid', { ...CardGrid, componentType: 'client' }],
   ['BadgeGrid', { ...BadgeGrid, componentType: 'client' }],
