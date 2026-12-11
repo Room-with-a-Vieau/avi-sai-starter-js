@@ -91,6 +91,13 @@
       "runCommand": "next:start"
     }
   },
+  "deployItems": {
+    "modules": [
+      "nextjs-starter",
+      "prosperabank",
+      "Project.click-click-launch"
+    ]
+  },
   "postActions": {
     "actions": {
       "warmUpCm": {
