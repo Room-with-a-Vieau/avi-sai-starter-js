@@ -1,5 +1,5 @@
 {
-  "source": "Demo feed standing in for the ISACA events API (CoreAPI). Content copied from isaca.org/training-and-events/conferences.",
+  "source": "Demo feed standing in for the ISACA events API (CoreAPI). Content copied from isaca.org/training-and-events/conferences. The last 10 items are illustrative sample entries (titles and dates not from isaca.org) added so MaxItems has a visible effect.",
   "items": [
     {
       "id": "student-summit-2027",
@@ -18,6 +18,96 @@
       "dates": "5–7 May 2027",
       "image": "/demo-feeds/north-america-2027.png",
       "url": "https://www.isaca.org/training-and-events/conferences/isaca-north-america-conference"
+    },
+    {
+      "id": "europe-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Europe Conference",
+      "summary": "Connect with digital trust professionals across Europe for sessions on audit, risk, security and governance.",
+      "dates": "14–16 April 2027",
+      "image": "/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "digital-trust-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Digital Trust Summit",
+      "summary": "Explore how organisations build and measure digital trust across people, process and technology.",
+      "dates": "10–11 March 2027",
+      "image": "/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "ai-governance-forum-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 AI Governance Forum",
+      "summary": "Practical guidance on governing, auditing and securing AI systems in the enterprise.",
+      "dates": "8 June 2027",
+      "image": "/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "asia-pacific-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Asia-Pacific Conference",
+      "summary": "Regional insights and networking for IS/IT audit, risk and security leaders in Asia-Pacific.",
+      "dates": "22–24 June 2027",
+      "image": "/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "cybersecurity-week-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Virtual Cybersecurity Week",
+      "summary": "A week of free virtual sessions on threat trends, controls and cyber resilience.",
+      "dates": "12–16 July 2027",
+      "image": "/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "audit-leaders-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 IT Audit Leaders Forum",
+      "summary": "Senior IT audit leaders share how they plan, staff and report on technology audits.",
+      "dates": "9–10 September 2027",
+      "image": "/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "privacy-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Privacy Summit",
+      "summary": "Data protection, privacy engineering and regulatory readiness for privacy professionals.",
+      "dates": "5 October 2027",
+      "image": "/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "middle-east-africa-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Middle East and Africa Conference",
+      "summary": "Governance, risk and security sessions for the digital trust community in the region.",
+      "dates": "26–28 October 2027",
+      "image": "/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "risk-summit-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 Virtual Risk Summit",
+      "summary": "Free virtual event on enterprise IT risk, quantification and emerging risk frameworks.",
+      "dates": "17 November 2027",
+      "image": "/demo-feeds/student-summit-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
+    },
+    {
+      "id": "women-in-tech-2027",
+      "type": "Conference",
+      "title": "ISACA 2027 SheLeadsTech Forum",
+      "summary": "Leadership, mentoring and career sessions supporting women in technology.",
+      "dates": "8 December 2027",
+      "image": "/demo-feeds/north-america-2027.png",
+      "url": "https://www.isaca.org/training-and-events/conferences"
     }
   ]
 }
