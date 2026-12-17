@@ -1,0 +1,63 @@
+---
+ID: "3f888e0e-52f5-5275-8f1b-6ee5cec58c55"
+Parent: "f936ccd1-ae07-5b98-af3d-112ffa6edd81"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Project/event-starter/Event/EventHero"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: EventHero
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query EventHero($contextItem: String!, $datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        eyebrow: field(name: "Eyebrow") { jsonValue }
+        text: field(name: "Text") { jsonValue }
+        image: field(name: "Image") { jsonValue }
+      }
+      item(path: $contextItem, language: $language) {
+        site: ancestors(includeTemplateIDs: ["{448108A3-CEA9-42E3-A86C-2D2BD325870E}"]) {
+          children {
+            results {
+              settings: children(includeTemplateIDs: ["{87EE084B-2268-5F7D-B153-A56928B753EC}"], first: 1) {
+                results {
+                  eventName: field(name: "EventName") { jsonValue }
+                  tagline: field(name: "Tagline") { jsonValue }
+                  startDate: field(name: "StartDate") { jsonValue }
+                  endDate: field(name: "EndDate") { jsonValue }
+                  venue: field(name: "Venue") { jsonValue }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: "/sitecore/templates/Project/event-starter/Components/Event Hero"
+- ID: "7d8ae35f-9ed1-43b5-96a2-0a5f040d4e4e"
+  Hint: Open Properties after Add
+  Value: 0
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{C034000C-F033-5BDF-8BBD-40EEDB7E3972}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']"
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Event Hero
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "62b18b29-c390-50e8-9f5b-f46125d6b660"

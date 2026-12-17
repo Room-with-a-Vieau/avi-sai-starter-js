@@ -1,0 +1,19 @@
+---
+ID: "bacaefeb-d05b-5797-bd9b-b0eeb2aebd11"
+Parent: "5183726d-b737-5c77-b221-0029f45cc3ec"
+Template: "5183726d-b737-5c77-b221-0029f45cc3ec"
+Path: "/sitecore/templates/Project/event-starter/Components/Event Highlights/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a3f165a3-6776-5cd2-8b74-8faca0e3e79f"
+    - ID: "d589548f-8efc-5c45-9dd5-a8e4f4a60980"
+      Hint: Title
+      Value: Section title

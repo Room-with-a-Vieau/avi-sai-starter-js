@@ -1,0 +1,29 @@
+---
+ID: "f4f2ebbf-a597-5041-959e-0bb87fa0b651"
+Parent: "f38fd72b-4b06-5fd4-be42-73a023e3732a"
+Template: "3aea335c-d06d-45b1-841a-cbc8d2d1ce40"
+Path: "/sitecore/system/Settings/Project/event-starter/Event Site Setup/Add Pages"
+SharedFields:
+- ID: "52c91c75-6698-4701-a8a2-242ace59a8d6"
+  Hint: Location
+  Value: "{E96B4685-0341-4077-AFCE-BCCE690B3927}"
+- ID: "7868e6bc-525c-4fce-ab8a-77da3e09b171"
+  Hint: Name
+  Value: Pages
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "e62c28f0-9d3b-46e2-8bec-a5e120542499"
+  Hint: Template
+  Value: "{F0AA07A4-A2CF-555E-B58E-E7FBA787C5F4}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "47053f3e-6020-526a-b9ce-f900bf586d7e"

@@ -1,0 +1,16 @@
+---
+ID: "f0aa07a4-a2cf-555e-b58e-e7fba787c5f4"
+Parent: "9920edb3-d6e2-53d9-a007-44ec605877a7"
+Template: "35e75c72-4985-4e09-88c3-0eac6cd1e64f"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7a514517-d1b6-5f49-9e62-4231c3cebe41"

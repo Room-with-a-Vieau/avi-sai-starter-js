@@ -1,0 +1,16 @@
+---
+ID: "1bab1a74-71eb-5a4b-9ba7-eda03a92cef8"
+Parent: "4c4f5ee2-e038-59fa-b7a1-db219e4629d7"
+Template: "4c4f5ee2-e038-59fa-b7a1-db219e4629d7"
+Path: "/sitecore/templates/Project/event-starter/Components/Event Hero/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d12a8679-89d0-52be-bee0-c1b6a870409d"

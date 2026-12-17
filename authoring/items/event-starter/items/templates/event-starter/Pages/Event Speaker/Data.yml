@@ -1,0 +1,20 @@
+---
+ID: "39bbc948-4e30-5eab-b8d8-a3dc3cabd7e3"
+Parent: "65412963-1cb6-5347-87a0-6c3f97d7b5ac"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: "/sitecore/templates/Project/event-starter/Pages/Event Speaker/Data"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e5aac883-1e75-5993-810b-d884d3ec857d"

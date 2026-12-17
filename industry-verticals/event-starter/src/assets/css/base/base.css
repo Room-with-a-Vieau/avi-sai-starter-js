@@ -1,0 +1,14 @@
+body {
+  @apply overflow-x-hidden text-black bg-white-light;
+}
+
+a {
+  @apply no-underline text-primary;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--event-accent);
+  outline-offset: 2px;
+}

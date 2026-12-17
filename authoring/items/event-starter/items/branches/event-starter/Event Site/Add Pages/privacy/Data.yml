@@ -1,0 +1,16 @@
+---
+ID: "a6e58727-6b68-5512-8c32-f239188a88cc"
+Parent: "124d96dd-e4a8-520c-bc5e-633ebe1ba741"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/privacy/Data"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "af872322-3e3d-5de2-9eea-d9238b590b2f"

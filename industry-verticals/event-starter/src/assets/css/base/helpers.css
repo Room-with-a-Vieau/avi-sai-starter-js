@@ -1,0 +1,11 @@
+.container {
+  @apply max-w-[1180px] mx-auto px-5 w-full;
+
+  &.container-fullwidth {
+    @apply max-w-full;
+  }
+
+  &.container-narrow {
+    @apply max-w-3xl;
+  }
+}

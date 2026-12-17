@@ -1,0 +1,16 @@
+---
+ID: "f9a9dcee-b96f-500a-8a8c-20580f4977a1"
+Parent: "1266d3c7-7739-5137-b6cd-ab4197b7f571"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/contact/Data"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "61cd2101-a4ff-571d-99af-af263589a44b"

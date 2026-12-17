@@ -1,0 +1,40 @@
+---
+ID: "6d1beaf8-1742-5a6d-b8a8-6644cbf97439"
+Parent: "49c00a3e-6ce3-56e7-beac-feeb30ddbe90"
+Template: "5183726d-b737-5c77-b221-0029f45cc3ec"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Home Data/Data/Highlights"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "2e1689ad-b585-5e8f-b231-222edda9f591"
+      Hint: Text2
+      Value: Describe one reason to attend.
+    - ID: "42d11108-0277-5d96-89ec-929ed2771d8d"
+      Hint: Title1
+      Value: "Highlight 1"
+    - ID: "565d9971-0a14-5e89-8056-56d46a0b7322"
+      Hint: Text1
+      Value: Describe one reason to attend.
+    - ID: "75bf1428-2cec-5ac9-825c-8ceb9a132522"
+      Hint: Text
+      Value: "<p>Introduce your event in one or two sentences.</p>"
+    - ID: "890b0545-b01f-5a1c-b738-36b6fc0ddce2"
+      Hint: Text3
+      Value: Describe one reason to attend.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3bee16ed-0510-57b3-a6df-3b2b4ac76e01"
+    - ID: "d589548f-8efc-5c45-9dd5-a8e4f4a60980"
+      Hint: Title
+      Value: What to expect
+    - ID: "eed8e734-4ec3-5387-b236-4abbd8ba19dc"
+      Hint: Title3
+      Value: "Highlight 3"
+    - ID: "f3a6f921-18be-56f5-bf26-0f132b771486"
+      Hint: Title2
+      Value: "Highlight 2"

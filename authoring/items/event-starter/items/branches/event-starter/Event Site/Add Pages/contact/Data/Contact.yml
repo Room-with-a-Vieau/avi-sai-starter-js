@@ -1,0 +1,27 @@
+---
+ID: "4b646c7e-4957-519d-ae77-dcdfb532568c"
+Parent: "f9a9dcee-b96f-500a-8a8c-20580f4977a1"
+Template: "aa549858-5fd3-52d8-9e57-f60883e1ffd0"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/contact/Data/Contact"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "3b823958-cdc1-5e2c-b9f1-5790fe763cae"
+      Hint: Text
+      Value: |
+        <p>Event team<br />Street address<br />City</p>
+        <p>hello@example.com</p>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0889aa51-3c32-5dc3-9c61-43a867e28cf6"
+    - ID: "9c1b7888-4dbc-550f-9bc6-2cf11139386f"
+      Hint: ThankYou
+      Value: Thank you. We received your request.
+    - ID: "f9d60c0d-9f71-5ea7-8bfa-7fd40379d821"
+      Hint: Title
+      Value: Request information

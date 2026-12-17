@@ -1,0 +1,22 @@
+---
+ID: "42f96013-e5ca-531f-987d-42136e6511af"
+Parent: "49c00a3e-6ce3-56e7-beac-feeb30ddbe90"
+Template: "4c4f5ee2-e038-59fa-b7a1-db219e4629d7"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Home Data/Data/Hero"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f2b8a0f6-3135-5f28-8d71-eac95523c6ec"
+    - ID: "b24e451a-cf4a-585c-a994-9cb575ceadf1"
+      Hint: Text
+      Value: "<p>Use this space to say who the event is for and why they should come.</p>"
+    - ID: "fe4cd5ff-41f1-58d5-ac86-0e6c5524d1e8"
+      Hint: Eyebrow
+      Value: Welcome to

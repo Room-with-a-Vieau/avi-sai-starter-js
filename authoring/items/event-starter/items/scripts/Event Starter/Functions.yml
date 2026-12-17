@@ -1,0 +1,16 @@
+---
+ID: "d937e586-25b5-5fc6-84f6-9e3053cb9d22"
+Parent: "9de508e5-cee7-5716-926b-083f263f77c7"
+Template: "ab154d3d-1126-4ab4-ac21-8b86e6bd70ea"
+Path: "/sitecore/system/Modules/PowerShell/Script Library/Event Starter/Functions"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "357526b7-94bd-534a-ac31-c7118191bbf9"

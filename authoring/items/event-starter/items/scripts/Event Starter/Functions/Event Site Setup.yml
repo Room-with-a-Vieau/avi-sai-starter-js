@@ -1,0 +1,83 @@
+---
+ID: "9bb0abff-fdb6-5f94-af8e-3a2b33f4046b"
+Parent: "d937e586-25b5-5fc6-84f6-9e3053cb9d22"
+Template: "dd22f1b3-bd87-4db2-9e7d-f7a496888d43"
+Path: "/sitecore/system/Modules/PowerShell/Script Library/Event Starter/Functions/Event Site Setup"
+SharedFields:
+- ID: "b1a94ff0-6897-47c0-9c51-aa6acb80b1f0"
+  Hint: Script
+  Value: |
+    function Invoke-ModuleScriptBody {
+        [CmdletBinding()]
+        param(
+            [Parameter(Mandatory = $true, Position = 0)]
+            [Item]$Site,
+    
+            [Parameter(Mandatory = $true, Position = 1)]
+            [Item[]]$TenantTemplates
+        )
+    
+        process {
+            Write-Verbose "Event site setup"
+            $sitePath = $Site.Paths.Path
+            $eventPageId = "{B8CDBCC1-A9BA-5648-B832-9DEEB0F24276}"
+    
+            # Home page
+            $homeItem = Get-Item -Path "$sitePath/Home" -Language $Site.Language
+            Set-ItemTemplate -Item $homeItem -Template $eventPageId
+            $homeItem = Get-Item -Path "$sitePath/Home" -Language $Site.Language
+            $homeItem.Editing.BeginEdit()
+            $homeItem["Title"] = "Home"
+            $homeItem["__Renderings"] = '<r xmlns:xsd="http://www.w3.org/2001/XMLSchema"><d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}" l="{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}"><r id="{3F888E0E-52F5-5275-8F1B-6EE5CEC58C55}" ds="local:/Data/Hero" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" ph="headless-main" uid="{3D4D11FD-F289-59B3-82B2-4C4AEC84F3CF}" /><r id="{1BE94FB0-B4E2-5FF3-8590-08643967EABC}" ds="local:/Data/Highlights" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2" ph="headless-main" uid="{2FDDC489-61DE-5468-92B6-8D217C4F9801}" /><r id="{07457D24-8FB2-50DE-BCA6-4CC424F57123}" ds="local:/Data/Featured Speakers" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3" ph="headless-main" uid="{89A6BFB1-DB52-5988-8C1C-6A642F377A5B}" /><r id="{59F0DCB2-087A-568A-8CD8-D1215F7A0650}" ds="local:/Data/Sponsors" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4" ph="headless-main" uid="{247BC1E0-346E-56EE-BF1E-C3962BD0FCC7}" /><r id="{75A8D4A3-4AEF-54C6-927F-8ABABA81D5F2}" ds="local:/Data/Call To Action" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5" ph="headless-main" uid="{AE11BF5E-9249-5718-BE1B-42126101D301}" /></d></r>'
+            $homeItem.Fields["__Final Renderings"].Reset()
+            $homeItem.Editing.EndEdit() | Out-Null
+    
+            # Header and footer on every page
+            $header = Get-Item -Path "$sitePath/Presentation/Partial Designs/Header" -Language $Site.Language
+            $footer = Get-Item -Path "$sitePath/Presentation/Partial Designs/Footer" -Language $Site.Language
+            foreach ($partial in @($header, $footer)) {
+                # Site creation can drop the layout while it copies these items, so it is written again here
+                $source = Get-Item -Path "master:/sitecore/templates/Branches/Project/event-starter/Event Site/Add Partial Designs/$($partial.Name)" -Language $Site.Language
+                $partial.Editing.BeginEdit()
+                $partial["__Final Renderings"] = $source["__Final Renderings"]
+                $partial.Editing.EndEdit() | Out-Null
+            }
+            $design = New-Item -Path "$sitePath/Presentation/Page Designs" -Name "Default" -ItemType "{1105B8F8-1E00-426B-BF1F-C840742D827B}"
+            $design.PartialDesigns = "$($header.ID)|$($footer.ID)"
+    
+            $templateIds = @("{B8CDBCC1-A9BA-5648-B832-9DEEB0F24276}", "{65412963-1CB6-5347-87A0-6C3F97D7B5AC}", "{32D881EF-8469-5267-9B26-242DC4456B07}", "{8090AF37-38C0-568D-8FD6-BF9EDE98A622}")
+            $collectionPage = Get-Item -Path "/sitecore/templates/Project/$($Site.Parent.Name)/Page" -ErrorAction SilentlyContinue
+            if ($null -ne $collectionPage) {
+                $templateIds += "$($collectionPage.ID)"
+            }
+            $map = [Sitecore.Text.UrlString]::new()
+            foreach ($templateId in $templateIds) {
+                $map[$templateId] = "$($design.ID)"
+            }
+            $pageDesigns = Get-Item -Path "$sitePath/Presentation/Page Designs" -Language $Site.Language
+            $pageDesigns.TemplatesMapping = [System.Web.HttpUtility]::UrlEncode($map.ToString())
+    
+            # Connect the sample sessions to the sample speakers of this site
+            $speakers = @(Get-ChildItem -Path "$sitePath/Home/speakers" | Sort-Object -Property Name)
+            $sessions = @(Get-ChildItem -Path "$sitePath/Home/sessions" | Sort-Object -Property Name)
+            if ($speakers.Count -gt 0) {
+                for ($i = 0; $i -lt $sessions.Count; $i++) {
+                    $session = $sessions[$i]
+                    $session.Editing.BeginEdit()
+                    $session["Speakers"] = "$($speakers[$i % $speakers.Count].ID)"
+                    $session.Editing.EndEdit() | Out-Null
+                }
+            }
+        }
+    }
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "395028da-501e-5b9a-914e-ee367ffdea8d"

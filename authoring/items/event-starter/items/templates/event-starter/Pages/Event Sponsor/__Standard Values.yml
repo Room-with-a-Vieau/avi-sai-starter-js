@@ -1,0 +1,37 @@
+---
+ID: "1b888167-ef63-50f4-bfda-8d34591e0ce9"
+Parent: "8090af37-38c0-568d-8fd6-bf9ede98a622"
+Template: "8090af37-38c0-568d-8fd6-bf9ede98a622"
+Path: "/sitecore/templates/Project/event-starter/Pages/Event Sponsor/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value:
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}"
+        l="{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}">
+        <r
+          id="{F3FBA635-30E9-5837-8ED4-EF82546D8883}"
+          par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+          ph="headless-main"
+          uid="{41F5A3B5-13DA-52CA-AA3B-6798E7487562}" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "68879d1d-07a0-5f7f-b9c2-554a756d4784"
+    - ID: "bbce4139-916f-552e-a03b-b66b9ddc323e"
+      Hint: Name
+      Value: "$name"

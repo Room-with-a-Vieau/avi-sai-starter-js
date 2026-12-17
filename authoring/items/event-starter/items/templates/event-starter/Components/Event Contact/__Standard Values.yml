@@ -1,0 +1,22 @@
+---
+ID: "a78029f6-95f7-586d-bb77-b65e3348b9d5"
+Parent: "aa549858-5fd3-52d8-9e57-f60883e1ffd0"
+Template: "aa549858-5fd3-52d8-9e57-f60883e1ffd0"
+Path: "/sitecore/templates/Project/event-starter/Components/Event Contact/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f4035ae3-80d1-58ed-ad02-658711814db1"
+    - ID: "9c1b7888-4dbc-550f-9bc6-2cf11139386f"
+      Hint: ThankYou
+      Value: Thank you. We received your request.
+    - ID: "f9d60c0d-9f71-5ea7-8bfa-7fd40379d821"
+      Hint: Title
+      Value: Contact title

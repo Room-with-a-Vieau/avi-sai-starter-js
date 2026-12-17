@@ -1,0 +1,22 @@
+---
+ID: "068aaf1f-e794-5b5e-b6a4-b493f69cbd6f"
+Parent: "8ede534c-1cb5-59cc-9326-e071a3b2f42b"
+Template: "fedf9448-36d8-5a8b-b119-263d5d58f014"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/register/confirmation/Data/Text"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "5b84667b-79e5-555a-9916-31af9d662100"
+      Hint: Title
+      Value: What happens next
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7407a0bb-16bd-58be-90da-cb702c41a2d2"
+    - ID: "ff2a89aa-a7c4-52fe-ad3f-a705b3132388"
+      Hint: Text
+      Value: "<p>Tell people what to expect before the event.</p>"

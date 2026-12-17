@@ -1,0 +1,22 @@
+---
+ID: "4fdfb83e-d103-5a18-a031-946d278faa5f"
+Parent: "49c00a3e-6ce3-56e7-beac-feeb30ddbe90"
+Template: "fedf9448-36d8-5a8b-b119-263d5d58f014"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Home Data/Data/Featured Speakers"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "5b84667b-79e5-555a-9916-31af9d662100"
+      Hint: Title
+      Value: Featured speakers
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6f99a5c0-198a-585e-9b39-7a927faa1c69"
+    - ID: "ff2a89aa-a7c4-52fe-ad3f-a705b3132388"
+      Hint: Text
+      Value: "<p>Introduce your main speakers.</p>"

@@ -1,0 +1,20 @@
+---
+ID: "fb0cb643-b428-5c65-a4b2-1bf0bbf70f4e"
+Parent: "b8cdbcc1-a9ba-5648-b832-9deeb0f24276"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: "/sitecore/templates/Project/event-starter/Pages/Event Page/Data"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d02cb32e-053c-5ea9-b131-50e12040b372"

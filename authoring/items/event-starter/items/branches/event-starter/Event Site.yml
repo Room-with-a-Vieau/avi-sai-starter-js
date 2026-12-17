@@ -1,0 +1,16 @@
+---
+ID: "9920edb3-d6e2-53d9-a007-44ec605877a7"
+Parent: "895d1f30-7dc2-5c2f-9758-bb431aa15653"
+Template: "85adbf5b-e836-4932-a333-fe0f9fa1ed1e"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "19c987cb-aafa-5bc4-b5e5-d1d86260e95c"

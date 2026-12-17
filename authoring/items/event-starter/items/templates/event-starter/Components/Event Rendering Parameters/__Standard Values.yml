@@ -1,0 +1,16 @@
+---
+ID: "c94db295-6fd3-51c3-8aaa-421cce4d7d01"
+Parent: "c034000c-f033-5bdf-8bbd-40eedb7e3972"
+Template: "c034000c-f033-5bdf-8bbd-40eedb7e3972"
+Path: "/sitecore/templates/Project/event-starter/Components/Event Rendering Parameters/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "11f15763-bb56-57e0-83c7-effaf02ab1ff"

@@ -1,0 +1,49 @@
+---
+ID: "135b2fe2-f009-55f7-af4f-e59a9514ffbc"
+Parent: "f936ccd1-ae07-5b98-af3d-112ffa6edd81"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Project/event-starter/Event/EventSessionDetail"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: EventSessionDetail
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query EventSessionDetail($contextItem: String!, $language: String!) {
+      item(path: $contextItem, language: $language) {
+        speakers: field(name: "Speakers") {
+          ... on MultilistField {
+            targetItems {
+              id
+              url { path }
+              name: field(name: "Name") { jsonValue }
+              jobTitle: field(name: "JobTitle") { jsonValue }
+              company: field(name: "Company") { jsonValue }
+              picture: field(name: "Picture") { jsonValue }
+            }
+          }
+        }
+      }
+    }
+- ID: "7d8ae35f-9ed1-43b5-96a2-0a5f040d4e4e"
+  Hint: Open Properties after Add
+  Value: 0
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{C034000C-F033-5BDF-8BBD-40EEDB7E3972}"
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Session Detail
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "65a0995b-9d9d-5d17-a7a5-8cee604eaf06"

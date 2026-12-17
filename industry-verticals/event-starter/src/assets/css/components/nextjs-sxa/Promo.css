@@ -1,0 +1,23 @@
+.component.promo {
+  @apply w-full;
+
+  > .component-content {
+    @apply flex flex-col gap-8 lg:flex-row lg:items-center;
+
+    > div {
+      @apply lg:basis-1/2;
+    }
+  }
+
+  &.promo-reversed > .component-content {
+    @apply lg:flex-row-reverse;
+  }
+
+  .field-promotext {
+    @apply text-3xl font-bold mb-4;
+  }
+
+  .field-promolink {
+    @apply mt-6;
+  }
+}

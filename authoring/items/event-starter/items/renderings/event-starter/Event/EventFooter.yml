@@ -1,0 +1,54 @@
+---
+ID: "08716a53-cea2-52ab-add0-83d6d0c1f643"
+Parent: "f936ccd1-ae07-5b98-af3d-112ffa6edd81"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Project/event-starter/Event/EventFooter"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: EventFooter
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query EventFooter($contextItem: String!, $language: String!) {
+      item(path: $contextItem, language: $language) {
+        site: ancestors(includeTemplateIDs: ["{448108A3-CEA9-42E3-A86C-2D2BD325870E}"]) {
+          children {
+            results {
+              settings: children(includeTemplateIDs: ["{87EE084B-2268-5F7D-B153-A56928B753EC}"], first: 1) {
+                results {
+                  eventName: field(name: "EventName") { jsonValue }
+                  tagline: field(name: "Tagline") { jsonValue }
+                  contactEmail: field(name: "ContactEmail") { jsonValue }
+                  linkedIn: field(name: "LinkedIn") { jsonValue }
+                  instagram: field(name: "Instagram") { jsonValue }
+                  facebook: field(name: "Facebook") { jsonValue }
+                  youTube: field(name: "YouTube") { jsonValue }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+- ID: "7d8ae35f-9ed1-43b5-96a2-0a5f040d4e4e"
+  Hint: Open Properties after Add
+  Value: 0
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{C034000C-F033-5BDF-8BBD-40EEDB7E3972}"
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Event Footer
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3e3d5a8d-432a-59a8-8cc6-7a5f303b6c7b"

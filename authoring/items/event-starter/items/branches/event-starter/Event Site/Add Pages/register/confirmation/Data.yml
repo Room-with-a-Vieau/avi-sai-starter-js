@@ -1,0 +1,16 @@
+---
+ID: "8ede534c-1cb5-59cc-9326-e071a3b2f42b"
+Parent: "eac4e764-5e0e-53ca-9bdf-db3387514048"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/register/confirmation/Data"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d90280ad-c177-51c5-84e7-aba67dad707f"

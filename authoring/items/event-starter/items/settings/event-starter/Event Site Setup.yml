@@ -1,0 +1,26 @@
+---
+ID: "f38fd72b-4b06-5fd4-be42-73a023e3732a"
+Parent: "b98e7eba-40b2-5b23-a997-d143b19208c5"
+Template: "bed31d6f-d968-45a9-b54e-12d7f977d861"
+Path: "/sitecore/system/Settings/Project/event-starter/Event Site Setup"
+SharedFields:
+- ID: "40deee2f-7595-40bd-b2c9-51f9e2346100"
+  Hint: Dependencies
+  Value: |
+    {C4D79D81-83E9-4506-AE8C-F7145C75762F}
+    {ED48A6C5-0E91-43AF-A2CE-4D00D5FE8F5D}
+    {0006F007-9BA4-4AB7-B336-65A1452BD255}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "53491d31-f232-5b9b-9817-9b417ae6e0b2"
+    - ID: "c202067e-7fab-4606-afb4-e76df2185ddc"
+      Hint: Name
+      Value: Event Site

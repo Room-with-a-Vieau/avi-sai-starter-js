@@ -1,0 +1,52 @@
+---
+ID: "5bd289f1-c7cd-5f36-ac15-471ce66d2c07"
+Parent: "f0aa07a4-a2cf-555e-b58e-e7fba787c5f4"
+Template: "b8cdbcc1-a9ba-5648-b832-9deeb0f24276"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/terms"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 700
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Terms
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{00E1DE5A-7B5F-5831-8245-E4BC64B0521A}"
+              p:after="r[@uid='{4C347EA5-E6A2-5443-9D36-3833C665B56E}']"
+              s:ds="local:/Data/Text"
+              s:id="{5FBFEC71-5594-53E5-BCCC-F93D7FA9C0F6}"
+              s:par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Terms
+    - ID: "67d4cc73-dd96-59ec-b8f6-eae68f259355"
+      Hint: Title
+      Value: Terms and conditions
+    - ID: "76d5f3dc-fd97-5b4e-818d-a26c50a861e2"
+      Hint: ShowInFooter
+      Value: 1
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5c8500b8-6a50-5463-96a0-174a37ae57a4"
+    - ID: "dab54d18-4827-5f75-b173-d1ce2d9003e3"
+      Hint: Summary
+      Value:

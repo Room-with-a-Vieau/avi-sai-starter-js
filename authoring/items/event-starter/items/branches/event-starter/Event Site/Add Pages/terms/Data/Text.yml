@@ -1,0 +1,22 @@
+---
+ID: "9209f505-58f6-59c8-827d-16e004cfa486"
+Parent: "8008b612-ca29-5376-8e22-95b138f05a39"
+Template: "fedf9448-36d8-5a8b-b119-263d5d58f014"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/terms/Data/Text"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "5b84667b-79e5-555a-9916-31af9d662100"
+      Hint: Title
+      Value:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "bf1cd5ca-60c8-5a3b-adac-87862db616be"
+    - ID: "ff2a89aa-a7c4-52fe-ad3f-a705b3132388"
+      Hint: Text
+      Value: "<p>Add your terms here.</p>"

@@ -1,0 +1,37 @@
+---
+ID: "6283dceb-9d8d-5cfb-80c8-c0438808ee59"
+Parent: "cf5692ef-4172-536d-a2bf-1213dcb26947"
+Template: "87ee084b-2268-5f7d-b153-a56928b753ec"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Event Settings/Event Settings"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "55cfe825-226e-5731-9d16-444e03ba1330"
+    - ID: "9a2bf018-2808-5ecd-be68-4cf472183700"
+      Hint: Tagline
+      Value: Add a short line about your event
+    - ID: "9cd137be-6391-515e-b082-859cf664cd65"
+      Hint: RegistrationLabel
+      Value: Register
+    - ID: "a7879623-3de9-5021-b0c4-4d0882441514"
+      Hint: AccentColor
+      Value: "#0f766e"
+    - ID: "b0c03b06-c48e-5c63-86b8-838c3edb8bd5"
+      Hint: ContactEmail
+      Value: "hello@example.com"
+    - ID: "cb753bc0-bd2a-57d9-a76e-f3de30512501"
+      Hint: EventName
+      Value: Your event name
+    - ID: "d6ae22e3-5a42-5317-ba51-41c19ed1e4f3"
+      Hint: Venue
+      Value: Add your venue
+    - ID: "e7c6ae47-5798-5cdc-9923-a1482c4c5508"
+      Hint: PrimaryColor
+      Value: "#334155"

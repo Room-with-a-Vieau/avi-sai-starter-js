@@ -1,0 +1,16 @@
+---
+ID: "1ef4b20f-24aa-5168-a9a6-5956b95033fc"
+Parent: "b98e7eba-40b2-5b23-a997-d143b19208c5"
+Template: "a87a00b1-e6db-45ab-8b54-636fec3b5523"
+Path: "/sitecore/system/Settings/Project/event-starter/Templates"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "60f06e57-709e-5279-8912-a56811f35672"

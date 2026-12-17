@@ -1,0 +1,36 @@
+---
+ID: "024bea2c-ca95-50dc-99c0-7588320226a8"
+Parent: "6dd2b178-3d7b-5997-95e0-88cc9d424b58"
+Template: "8090af37-38c0-568d-8fd6-bf9ede98a622"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Pages/sponsors/sponsor-2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+Languages:
+- Language: en
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: "Sponsor 2"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Sponsor name 2"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "39fecb4e-0a4b-555e-8b3a-2a3c553aab21"
+    - ID: "bbce4139-916f-552e-a03b-b66b9ddc323e"
+      Hint: Name
+      Value: "Sponsor name 2"
+    - ID: "fbee7c4d-01c3-55a7-9e0b-8b45363e9c28"
+      Hint: Level
+      Value: Gold
+    - ID: "fe0ea8e0-bc68-5810-9260-a7abb24550c2"
+      Hint: Description
+      Value: "<p>Add a short description of this sponsor.</p>"

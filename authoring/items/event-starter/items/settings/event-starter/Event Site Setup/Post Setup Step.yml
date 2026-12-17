@@ -1,0 +1,23 @@
+---
+ID: "c0a7bf94-73b5-540c-b0c9-6da8a488efc2"
+Parent: "f38fd72b-4b06-5fd4-be42-73a023e3732a"
+Template: "8ff2febf-f6d2-461d-9ed3-8b0cb5d9d86f"
+Path: "/sitecore/system/Settings/Project/event-starter/Event Site Setup/Post Setup Step"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 300
+- ID: "c0a5bd91-e658-46ce-b631-77ce337d8e6e"
+  Hint: Script
+  Value: "{0668C752-9FE5-57DD-A4CB-EC273BE14A46}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "108f481d-486b-57cd-a0f4-6de4c8f5fda4"

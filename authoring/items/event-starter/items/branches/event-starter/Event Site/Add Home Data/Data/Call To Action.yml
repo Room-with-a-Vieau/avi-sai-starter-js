@@ -1,0 +1,22 @@
+---
+ID: "cc6d69aa-4ece-5bfa-b114-70dffaaabeda"
+Parent: "49c00a3e-6ce3-56e7-beac-feeb30ddbe90"
+Template: "8eab9ccb-c53d-54ef-bbf3-6c0e8ad50595"
+Path: "/sitecore/templates/Branches/Project/event-starter/Event Site/Add Home Data/Data/Call To Action"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "2c147575-8dd4-5c3b-b7d7-ccef78cb4742"
+      Hint: Title
+      Value: Join us
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "204e374d-44c5-53df-8652-c38ad48a2f32"
+    - ID: "a174dacf-fc30-5cf3-9ed7-893ac40e1d9b"
+      Hint: Text
+      Value: "<p>Add a last reason to register.</p>"

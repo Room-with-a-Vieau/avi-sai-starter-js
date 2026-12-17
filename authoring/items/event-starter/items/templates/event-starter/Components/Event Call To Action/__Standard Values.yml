@@ -1,0 +1,19 @@
+---
+ID: "f9dd8684-e4af-57c7-adc2-ce0d4a308f7a"
+Parent: "8eab9ccb-c53d-54ef-bbf3-6c0e8ad50595"
+Template: "8eab9ccb-c53d-54ef-bbf3-6c0e8ad50595"
+Path: "/sitecore/templates/Project/event-starter/Components/Event Call To Action/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T000000Z
+    - ID: "2c147575-8dd4-5c3b-b7d7-ccef78cb4742"
+      Hint: Title
+      Value: Call to action title
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d6183eb8-b130-5ef1-857f-84986bcfdeef"

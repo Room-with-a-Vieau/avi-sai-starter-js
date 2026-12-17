@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+@import './base/sitecore.css';
+@import './base/base.css';
+@import './base/typography.css';
+@import './base/helpers.css';
+@import 'tailwindcss/base';
+@import './layout/layout.css';
+@import './layout/sxaLayout.css';
+@import './layout/text.css';
+@import './components/nextjs-sxa/Promo.css';
+@import './components/nextjs-sxa/RichText.css';
+@import './components/nextjs-sxa/Title.css';
+@import './components/Event.css';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
