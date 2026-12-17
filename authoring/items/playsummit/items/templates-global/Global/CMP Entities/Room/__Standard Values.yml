@@ -1,0 +1,17 @@
+---
+ID: "63f47ef8-a282-4715-8527-c5ae66a27581"
+Parent: "f7e573b9-48d8-421e-b81a-e472e5b7f072"
+Template: "f7e573b9-48d8-421e-b81a-e472e5b7f072"
+Path: /sitecore/templates/Project/Global/CMP Entities/Room/__Standard Values
+SharedFields:
+- ID: "c9283d9e-7c29-4419-9c28-5a5c8ff53e84"
+  Hint: __Bucketable
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a6375119-daba-4db1-9ffa-cf16cdcb96fa"

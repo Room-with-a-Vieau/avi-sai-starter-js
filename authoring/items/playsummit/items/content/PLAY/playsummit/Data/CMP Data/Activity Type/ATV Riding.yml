@@ -1,0 +1,16 @@
+---
+ID: "5ec6934b-35e4-452c-89d8-f826d8ce772f"
+Parent: "afb5e96c-39b3-416e-8885-ab22ba684409"
+Template: "f2387810-b5e4-4ccb-a327-60738e440a66"
+Path: /sitecore/content/PLAY/playsummit/Data/CMP Data/Activity Type/ATV Riding
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1797dcfd-27ba-4690-ab91-1fc9b6f2b90e"
+    - ID: "e6dd8379-422c-41c1-863c-947992df1836"
+      Hint: Name
+      Value: ATV Riding

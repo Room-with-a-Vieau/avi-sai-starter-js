@@ -1,0 +1,25 @@
+---
+ID: "37743629-9cc3-407b-8420-5aac71131606"
+Parent: "70756637-66a4-49bb-9e8b-99bb99662e69"
+Template: "905b44f3-db0d-4050-a738-1ece2ebb8509"
+Path: /sitecore/content/PLAY/playsummit/Data/CMP Data/Testimonies/Striva
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "28c193d1-5cd7-4c20-887d-c68a73b323cd"
+      Hint: Testimony
+      Value: |
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur sodales mi in magna accumsan,&nbsp;Sed varius dolor non mi ornare pulvinar. vitae finibus libero fringilla. Duis posuere a lorem quis pretium. Sed varius dolor non mi ornare pulvinar.</p>
+        
+    - ID: "30de01d7-233e-42ac-bb14-751e9d60b1cd"
+      Hint: Provider
+      Value: Striva
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3eb32630-2c64-42f3-8200-63e26ef07a7c"
+    - ID: "a4eb8a28-879d-41d9-87c9-2ed2f03d0ae4"
+      Hint: Logo
+      Value: |
+        <image mediaid="{18EDFB7F-6ADB-5061-831B-D39AB7894CCA}" alt="Striva Logo" />

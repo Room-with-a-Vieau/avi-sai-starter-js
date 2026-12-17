@@ -1,0 +1,17 @@
+---
+ID: "e19540b4-34d5-4b25-a65d-93f441d02ec7"
+Parent: "0bc9237d-12eb-47a5-afed-a65188324358"
+Template: "0bc9237d-12eb-47a5-afed-a65188324358"
+Path: /sitecore/templates/Project/Global/CMP Entities/Timeslot/__Standard Values
+SharedFields:
+- ID: "c9283d9e-7c29-4419-9c28-5a5c8ff53e84"
+  Hint: __Bucketable
+  Value: 1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e4481a9f-aba8-4e18-a456-c0f130a5c311"

@@ -1,0 +1,13 @@
+---
+ID: "95418599-bea1-591e-a82e-99f2e978a58f"
+Parent: "1f476f1c-822a-5a88-8f7e-2431b77d1b70"
+Template: "1f476f1c-822a-5a88-8f7e-2431b77d1b70"
+Path: /sitecore/templates/Project/Global/Section/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c2443886-d706-4456-a41d-86328b933b01"

@@ -1,0 +1,16 @@
+---
+ID: "2042ad6a-d00c-4e05-9c0b-15848ee8565e"
+Parent: "afb5e96c-39b3-416e-8885-ab22ba684409"
+Template: "f2387810-b5e4-4ccb-a327-60738e440a66"
+Path: /sitecore/content/PLAY/playsummit/Data/CMP Data/Activity Type/Indoor Sport
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9fc3c6d8-dc70-4feb-bab9-f85780bff671"
+    - ID: "e6dd8379-422c-41c1-863c-947992df1836"
+      Hint: Name
+      Value: Indoor Sport

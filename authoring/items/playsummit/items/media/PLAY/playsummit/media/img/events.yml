@@ -1,0 +1,13 @@
+---
+ID: "12382b13-b9b5-5fab-9556-f9e9e49dcc46"
+Parent: "6fc0aba3-620e-5067-a61c-7d4c7163ef11"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/PLAY/playsummit/media/img/events"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c4fc344b-4474-5ce5-9839-8caa186369c1"
