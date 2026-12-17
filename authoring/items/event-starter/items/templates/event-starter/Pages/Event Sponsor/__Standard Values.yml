@@ -26,12 +26,18 @@ Languages:
   Versions:
   - Version: 1
     Fields:
+    - ID: "246173e5-bda6-4e4e-a235-1d8a31e79a66"
+      Hint: baseOgTitle
+      Value: "$name"
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260101T000000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
       Value: "68879d1d-07a0-5f7f-b9c2-554a756d4784"
+    - ID: "a1b03767-ad31-45d6-8edb-1940f1ab4d0d"
+      Hint: baseMetadataTitle
+      Value: "$name"
     - ID: "bbce4139-916f-552e-a03b-b66b9ddc323e"
       Hint: Name
       Value: "$name"

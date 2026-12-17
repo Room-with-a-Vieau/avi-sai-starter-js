@@ -31,6 +31,9 @@ Languages:
               s:ph="headless-main" />
           </d>
         </r>
+    - ID: "246173e5-bda6-4e4e-a235-1d8a31e79a66"
+      Hint: baseOgTitle
+      Value: Register
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260101T000000Z
@@ -46,6 +49,9 @@ Languages:
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
       Value: "be414c95-5a40-5368-83b1-d7ef5347dc78"
+    - ID: "a1b03767-ad31-45d6-8edb-1940f1ab4d0d"
+      Hint: baseMetadataTitle
+      Value: Register
     - ID: "dab54d18-4827-5f75-b173-d1ce2d9003e3"
       Hint: Summary
       Value: Save your place.

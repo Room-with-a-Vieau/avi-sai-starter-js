@@ -28,8 +28,13 @@ SharedFields:
             $homeItem = Get-Item -Path "$sitePath/Home" -Language $Site.Language
             $homeItem.Editing.BeginEdit()
             $homeItem["Title"] = "Home"
+            $homeItem["baseMetadataTitle"] = "Home"
+            $homeItem["baseOgTitle"] = "Home"
             $homeItem["__Renderings"] = '<r xmlns:xsd="http://www.w3.org/2001/XMLSchema"><d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}" l="{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}"><r id="{3F888E0E-52F5-5275-8F1B-6EE5CEC58C55}" ds="local:/Data/Hero" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" ph="headless-main" uid="{3D4D11FD-F289-59B3-82B2-4C4AEC84F3CF}" /><r id="{1BE94FB0-B4E2-5FF3-8590-08643967EABC}" ds="local:/Data/Highlights" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2" ph="headless-main" uid="{2FDDC489-61DE-5468-92B6-8D217C4F9801}" /><r id="{07457D24-8FB2-50DE-BCA6-4CC424F57123}" ds="local:/Data/Featured Speakers" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3" ph="headless-main" uid="{89A6BFB1-DB52-5988-8C1C-6A642F377A5B}" /><r id="{59F0DCB2-087A-568A-8CD8-D1215F7A0650}" ds="local:/Data/Sponsors" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4" ph="headless-main" uid="{247BC1E0-346E-56EE-BF1E-C3962BD0FCC7}" /><r id="{75A8D4A3-4AEF-54C6-927F-8ABABA81D5F2}" ds="local:/Data/Call To Action" par="GridParameters=%7BF61E01E9-711A-4C99-AE30-4E28463E1DF7%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5" ph="headless-main" uid="{AE11BF5E-9249-5718-BE1B-42126101D301}" /></d></r>'
             $homeItem.Fields["__Final Renderings"].Reset()
+            # Sitecore's automatic thumbnail does not support the CSS of this site, so new sites start with a fixed picture
+            $homeItem["__AutoThumbnails"] = ""
+            $homeItem["__Thumbnail"] = '<image mediaid="{794F9CA6-04BD-5ED4-9749-E5CF8C5EF0FA}" />'
             $homeItem.Editing.EndEdit() | Out-Null
     
             # Header and footer on every page
@@ -56,18 +61,6 @@ SharedFields:
             }
             $pageDesigns = Get-Item -Path "$sitePath/Presentation/Page Designs" -Language $Site.Language
             $pageDesigns.TemplatesMapping = [System.Web.HttpUtility]::UrlEncode($map.ToString())
-    
-            # Connect the sample sessions to the sample speakers of this site
-            $speakers = @(Get-ChildItem -Path "$sitePath/Home/speakers" | Sort-Object -Property Name)
-            $sessions = @(Get-ChildItem -Path "$sitePath/Home/sessions" | Sort-Object -Property Name)
-            if ($speakers.Count -gt 0) {
-                for ($i = 0; $i -lt $sessions.Count; $i++) {
-                    $session = $sessions[$i]
-                    $session.Editing.BeginEdit()
-                    $session["Speakers"] = "$($speakers[$i % $speakers.Count].ID)"
-                    $session.Editing.EndEdit() | Out-Null
-                }
-            }
         }
     }
 Languages:
@@ -80,4 +73,4 @@ Languages:
       Value: 20260101T000000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "395028da-501e-5b9a-914e-ee367ffdea8d"
+      Value: "717e0610-1d3c-57b1-b868-dfd83e55e80a"

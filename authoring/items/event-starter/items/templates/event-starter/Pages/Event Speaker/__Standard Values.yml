@@ -29,9 +29,15 @@ Languages:
     - ID: "0c1f16d3-7947-5746-ab6c-58cfa3aa3d02"
       Hint: Name
       Value: "$name"
+    - ID: "246173e5-bda6-4e4e-a235-1d8a31e79a66"
+      Hint: baseOgTitle
+      Value: "$name"
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20260101T000000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
       Value: "cbd3f476-fb7d-5732-af90-c113408f6f32"
+    - ID: "a1b03767-ad31-45d6-8edb-1940f1ab4d0d"
+      Hint: baseMetadataTitle
+      Value: "$name"

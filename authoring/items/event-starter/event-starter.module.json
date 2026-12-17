@@ -27,6 +27,11 @@
         "name": "scripts",
         "path": "/sitecore/system/Modules/PowerShell/Script Library/Event Starter",
         "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "media",
+        "path": "/sitecore/media library/Project/event-starter",
+        "allowedPushOperations": "CreateUpdateAndDelete"
       }
     ]
   }
