@@ -109,14 +109,7 @@
       "type": "sxa",
       "buildCommand": "build",
       "runCommand": "next:start"
-    }
-  },
-  "deployItems": {
-    "modules": [
-      "nextjs-starter",
-      "prosperabank",
-      "Project.click-click-launch"
-    ],
+    },
     "andrew-vieauniversity": {
       "path": "./industry-verticals/andrew-vieauniversity",
       "nodeVersion": "24.22.3",
@@ -127,6 +120,13 @@
       "buildCommand": "build",
       "runCommand": "next:start"
     }
+  },
+  "deployItems": {
+    "modules": [
+      "nextjs-starter",
+      "prosperabank",
+      "Project.click-click-launch"
+    ]
   },
   "postActions": {
     "actions": {
