@@ -547,7 +547,10 @@ if (hasLive) {
   // footer shape and sample content, from the Home capture
   const live = readJson(join(demo, "sections.json")), built = readJson(join(demo, "sections.demo.json"));
   if (live && built) {
-    const wantLabels = topLabels(chromeBands(live).footer), haveLabels = JSON.stringify(chromeBands(built).footer?.elements ?? []).toLowerCase();
+    // a rebranded demo (rename.json, as section-capture.mjs --compare reads it) shows its own name where the live footer shows the prospect's
+    const renames = (readJson(join(demo, "rename.json")) ?? []).filter((r) => r?.from && r?.to);
+    const rebrand = (t) => renames.reduce((s, r) => s.replace(new RegExp(String(r.from).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), r.to), String(t || ""));
+    const wantLabels = topLabels(chromeBands(live).footer).map(rebrand), haveLabels = JSON.stringify(chromeBands(built).footer?.elements ?? []).toLowerCase();
     const missing = wantLabels.filter((t) => !haveLabels.includes(t.toLowerCase()));
     if (missing.length) fail(`footer is missing the prospect's columns (${missing.slice(0, 6).join(", ")})`, "The measured first row is the column headings. A variant with fewer title fields cannot hold them: build a component with one column per heading and fill it. The SE cannot accept this.");
     for (const poison of ["Why PLAY! finance", "Copyright © Sitecore"]) if (JSON.stringify(built).includes(poison)) fail(`footer still shows the Footer template sample "${poison}"`, "Fill the footer datasource from the measured footer and read it back. A field still equal to the template standard value is not content.");

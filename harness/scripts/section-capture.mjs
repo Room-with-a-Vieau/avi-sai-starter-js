@@ -126,7 +126,11 @@ if (flags.compare && result) {
   if (!ref) die(`${flags.compare} not found in the demo folder`);
   const lum = (h) => { const m = /^#?([0-9a-f]{6})$/i.exec(h || ""); if (!m) return null; return [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16)); };
   const far = (a, b, t) => { const A = lum(a), B = lum(b); if (!A || !B) return a !== b; return Math.max(...A.map((v, i) => Math.abs(v - B[i]))) > t; };
-  const norm = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 50);   // 50: captures made before the 400-character text limit hold 80 characters
+  // a demo built under another name (the SE's rebrand, written in the demo folder's rename.json as [{ "from": "...", "to": "..." }], most
+  // specific first) shows that name where the live site shows its own: headings and footer labels are compared with the rename applied
+  const renames = (readJson(join(demo, "rename.json")) ?? []).filter((r) => r?.from && r?.to);
+  const rebrand = (t) => renames.reduce((s, r) => s.replace(new RegExp(String(r.from).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), r.to), String(t || ""));
+  const norm = (t) => rebrand(t).toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 50);   // 50: captures made before the 400-character text limit hold 80 characters
   const refBands = chromeBands(ref), demoBands = chromeBands(result);
   // live bands the approved plan drops on purpose (droppedLiveSections, validated by P12b/P12c) are not built: they never take a built band
   const planObj = (() => { try { return parseYaml(readFileSync(join(demo, "demo-plan.yaml"), "utf8")); } catch { return null; } })();
@@ -178,7 +182,7 @@ if (flags.compare && result) {
     // a carousel/scroller (or a band wider than the viewport) has no meaningful content width: its width is the hidden slides
     if (R.contentWidth && !R.scroller && Math.abs(D.contentWidth - R.contentWidth) > R.contentWidth * 0.2) bad.push(`${nm}: content width ${D.contentWidth}px (prospect ${R.contentWidth}px)`);
     if (!isFooter) return;
-    const wantLabels = topLabels(R), gotLabels = topLabels(D);
+    const wantLabels = topLabels(R).map(rebrand), gotLabels = topLabels(D);
     if (wantLabels.length >= 3 && wantLabels.length !== gotLabels.length) bad.push(`COLUMNS ${nm}: ${gotLabels.length} columns (prospect ${wantLabels.length}: ${wantLabels.join(", ")})`);
     const have = JSON.stringify(D.elements ?? []).toLowerCase();
     const missingLabels = wantLabels.filter((t) => !have.includes(String(t).toLowerCase()));

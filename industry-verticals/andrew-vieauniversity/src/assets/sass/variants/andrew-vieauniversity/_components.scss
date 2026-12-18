@@ -1,0 +1,378 @@
+// AndrewVieauniversity client variants: per-component looks (measured values, 1425px viewport).
+.avu {
+  &.avu-pad-xs { padding-top: 24px; padding-bottom: 24px; }
+  &.avu-pad-quote { padding-top: 64px; padding-bottom: 40px; }
+  &.avu-pad-statement { padding-top: 90px; padding-bottom: 90px; }
+
+  .avu-center { justify-content: center; }
+  .avu-rounded { border-radius: 12px; overflow: hidden; }
+  .avu-mb { margin-bottom: 40px; }
+  .avu-mt { margin-top: 40px; }
+  .avu-text-red { color: var(--v-red); }
+  .avu-body { font-size: 16px; line-height: 1.5; p:last-child { margin-bottom: 0; } }
+  .avu-lead-narrow { max-width: 620px; margin-left: auto; margin-right: auto; }
+  .avu-media-32 { aspect-ratio: 3 / 2; }
+  .avu-h-card-lg { font-size: 24px; }
+  .avu-h-name { font-size: 24px; }
+  .avu-h-giant {
+    font-family: var(--v-serif); font-weight: 400; font-size: clamp(56px, 8.4vw, 120px); line-height: 1; margin: 0 0 24px;
+  }
+  .avu-card-title-link { text-decoration: none; color: inherit; &:hover { text-decoration: underline; } }
+
+  // Split: text beside media
+  .avu-split {
+    display: grid; gap: 40px; align-items: center;
+    @media (min-width: 992px) { grid-template-columns: 1fr 1fr; gap: 24px; }
+  }
+  .avu-split-top { align-items: start; }
+  .avu-split-text { max-width: 620px; }
+
+  // Rows (card with media left)
+  .avu-rows { display: flex; flex-direction: column; gap: 16px; }
+  .avu-row-card {
+    display: grid; grid-template-columns: 1fr; gap: 0; background: var(--v-light); border-radius: 12px; overflow: hidden;
+    @media (min-width: 576px) { grid-template-columns: 220px 1fr; }
+    .avu-media { aspect-ratio: auto; height: 100%; min-height: 165px; }
+  }
+  .avu-row-card-body { padding: 20px 24px; display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+  .avu-row-link { text-decoration: none; color: inherit; &:hover .avu-h-card { text-decoration: underline; } }
+  .avu-player { @media (min-width: 576px) { grid-template-columns: 134px 1fr; } .avu-media { min-height: 134px; } }
+
+  // Overlay card (photo with a card over its lower right)
+  &.avu-overlay-card { position: relative; }
+  .avu-overlay-media { aspect-ratio: 16 / 9; max-height: 760px; width: 100%; overflow: hidden; img { width: 100%; height: 100%; object-fit: cover; } }
+  .avu-overlay-wrap { position: relative; }
+  .avu-overlay-box {
+    background: var(--v-light); padding: 32px; max-width: 373px; margin: -120px 0 0 auto; position: relative; z-index: 1;
+    @media (max-width: 767.98px) { max-width: none; margin-top: 0; }
+  }
+
+  // Editorial card
+  .avu-editorial {
+    display: grid; gap: 32px 60px;
+    @media (min-width: 992px) { grid-template-columns: 1fr 1fr; align-items: start; }
+    .avu-media { border-radius: 12px; overflow: hidden; }
+  }
+  .avu-editorial-card {
+    background: var(--v-light); border-radius: 12px; overflow: hidden;
+    .avu-media { border-radius: 0; }
+    .avu-editorial-card-body { padding: 32px; .avu-h-card { margin: 0 0 16px; } p { margin: 0 0 12px; } }
+  }
+
+  // Article / course card in the right-hand column
+  .avu-article-card { border-radius: 12px; overflow: hidden; max-width: 663px; }
+
+  // Heading CTA
+  &.heading-cta {
+    .avu-hc-inner.avu-narrow { text-align: center; max-width: 900px; }
+    &.avu-hero { padding-top: 64px; padding-bottom: 48px; }
+    &.avu-section { padding-top: 48px; padding-bottom: 16px; .avu-hc-inner { max-width: 663px; } }
+    &.avu-red { text-align: center; .avu-hc-inner { max-width: 900px; margin: 0 auto; } .avu-btn { background: var(--v-red); } }
+  }
+  .avu-hc-two {
+    display: grid; gap: 24px;
+    @media (min-width: 992px) { grid-template-columns: 1fr 1fr; }
+  }
+  .avu-hc-card {
+    display: grid; gap: 12px; padding: 24px 0; border-top: 1px solid #d5d5d4;
+    @media (min-width: 992px) { grid-template-columns: 1fr 1fr; margin-left: calc(50% + 12px); grid-template-columns: 1fr; }
+  }
+
+  // Four / three column cards
+  .avu-card-profile { border-radius: 12px; overflow: hidden; background: var(--v-light); }
+  &.four-column-cta.avu-profiles .avu-card { background: var(--v-light); border-radius: 12px; overflow: hidden; }
+  &.three-column-cta {
+    &.avu-profiles .avu-card { background: var(--v-dark-card); color: #fff; border-radius: 12px; overflow: hidden; .avu-small { color: var(--v-on-dark-muted); } }
+    &.avu-dark-with-intro .avu-row-card { background: var(--v-dark-card); color: #fff; .avu-small { color: var(--v-on-dark-muted); } }
+    &.avu-dark-with-intro .avu-rows { max-width: 663px; margin-left: auto; }
+    &.avu-red .avu-card { background: var(--v-red); color: #fff; border-radius: 12px; overflow: hidden; .avu-small { color: #f3d9d9; } }
+    &.avu-red .avu-btn { background: #fff; color: var(--v-red-band); }
+    // Mosaic / Grid: #eaeaea cards with 12px corners in the right-hand column (photo on top, 32px padded body); the video is a
+    // tile of its own as tall as its row (first in Mosaic, second in Grid)
+    &.avu-mosaic, &.avu-grid {
+      .avu-grid-2 { gap: 20px; }
+      .avu-card { background: var(--v-light); border-radius: 12px; overflow: hidden; .avu-media { border-radius: 0; } .avu-card-body { padding: 32px; } }
+      .avu-tile-video { border-radius: 12px; aspect-ratio: auto; height: 100%; min-height: 480px; }
+    }
+    &.avu-grid .avu-grid-2 { > .avu-card:first-of-type { order: 0; } > .avu-tile-video { order: 1; } > .avu-card ~ .avu-card { order: 2; } }
+    &.avu-centered-intro .avu-card, &.avu-with-intro .avu-card { background: #fff; border-radius: 12px; overflow: hidden; }
+  }
+  .avu-grid-feature {
+    @media (min-width: 992px) {
+      grid-template-columns: 2fr 1fr 1fr;
+      > :first-child { grid-row: span 1; }
+    }
+  }
+  .avu-tile-video { border-radius: 0; }
+
+  // Stats: a #111111 rounded panel holding #191919 stat cards (measured on the live bands)
+  .avu-stats-panel {
+    background: #111111; color: #fff; border-radius: 12px; padding: 40px; display: grid; gap: 24px;
+    &.avu-stats-split { @media (min-width: 992px) { grid-template-columns: 5fr 7fr; gap: 40px; align-items: start; } }
+  }
+  .avu-stats-intro { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+  .avu-stats-title { font-family: var(--v-serif); font-weight: 400; font-size: clamp(36px, 3.8vw, 54px); line-height: 1.1; margin: 0; color: #fff; }
+  .avu-stats-text { font-size: 18px; line-height: 1.5; p { margin: 0; } }
+  .avu-stats {
+    display: grid; gap: 20px; text-align: center; grid-template-columns: repeat(2, 1fr);
+    @media (min-width: 768px) { grid-template-columns: repeat(var(--stats, 3), 1fr); }
+  }
+  .avu-stats-split .avu-stats {
+    @media (min-width: 768px) {
+      grid-template-columns: repeat(6, 1fr);
+      .avu-stat { grid-column: span 2; }
+      .avu-stat:nth-child(-n + 2) { grid-column: span 3; }
+    }
+  }
+  .avu-stat {
+    background: #191919; border-radius: 12px; padding: 40px 20px 24px; min-height: 177px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
+  }
+  .avu-stat-value { font-size: clamp(40px, 3.9vw, 56px); font-weight: 500; line-height: 1.1; margin: 0; }
+  .avu-stat-caption { font-size: 15px; line-height: 1.4; margin: 0; color: var(--v-on-dark-muted, #b6b1a9); }
+
+  // Quote / statement
+  .avu-quote-col blockquote, .avu-quote-center blockquote { margin: 0; }
+  .avu-quote-center { max-width: 746px; margin: 0 auto; text-align: center; }
+  .avu-statement {
+    font-family: var(--v-serif); font-weight: 400; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.2; letter-spacing: -0.5px;
+    p { margin: 0; }
+  }
+  &.quote.avu-statement .avu-quote-center { max-width: 1100px; }
+  .avu-quote-by { margin-top: 16px; display: flex; flex-direction: column; gap: 2px; }
+  .avu-quote-name { font-weight: 500; }
+
+  // Red CTA (photo under a red tint, giant heading)
+  &.avu-red-hero { position: relative; color: #fff; text-align: center; overflow: hidden; background: var(--v-red-band); }
+  .avu-red-hero-media {
+    position: absolute; inset: 0;
+    img { width: 100%; height: 100%; object-fit: cover; opacity: 0.35; mix-blend-mode: multiply; }
+  }
+  .avu-red-hero-text { position: relative; padding-top: 160px; padding-bottom: 160px; max-width: 1100px; }
+  .avu-btn-light { background: #fff; color: var(--v-red-band); &:hover, &:focus { background: #f3f3f3; color: var(--v-red-band); } }
+
+  // Photo beside a red card
+  .avu-split-even { align-items: stretch; }
+  .avu-red-card {
+    background: var(--v-red); color: #fff; border-radius: 12px; padding: 48px; display: flex; flex-direction: column; justify-content: center; gap: 24px;
+    .avu-eyebrow { color: #fff; }
+    .avu-arrow-link { color: #fff; }
+  }
+  .avu-statement-sm { font-family: var(--v-serif); font-size: clamp(26px, 2.8vw, 40px); line-height: 1.2; p { margin: 0; } }
+
+  // Rich text prose
+  .avu-prose {
+    max-width: 663px;
+    h2, h3 { font-family: var(--v-serif); font-weight: 400; font-size: clamp(28px, 2.5vw, 35.3px); line-height: 1.2; margin: 32px 0 16px; }
+    h2:first-child, h3:first-child { margin-top: 0; }
+    a { color: var(--v-red); }
+  }
+
+  // Testimonials slider
+  &.testimonials { overflow: hidden; }
+  .avu-map-bg { position: absolute; inset: 0; opacity: 0.25; pointer-events: none; img { width: 100%; height: 100%; object-fit: cover; } }
+  .avu-slider { position: relative; }
+  .avu-slide { background: #fff; }
+  .avu-slider-nav { display: flex; align-items: center; gap: 16px; margin-top: 16px; }
+  .avu-slider-btn {
+    width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--v-ink); background: transparent; color: var(--v-ink);
+    display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+    &:hover, &:focus-visible { background: var(--v-ink); color: #fff; }
+  }
+  .avu-slider-count { font-size: 16px; }
+
+  // Comparison
+  .avu-compare { padding: 40px; }
+  .avu-compare-title { margin-bottom: 24px; }
+  .avu-compare-col { border-top: 1px solid #c9c9c7; padding-top: 16px; }
+  .avu-compare-figure { font-size: clamp(36px, 3.4vw, 48px); font-weight: 500; line-height: 1.1; margin: 0 0 8px; }
+
+  // Two column cards
+  .avu-two-card { display: flex; flex-direction: column; gap: 12px; .avu-media { margin-bottom: 8px; } }
+
+  // Gallery
+  .avu-intro-statement { max-width: 1100px; .avu-lead { font-family: var(--v-serif); font-size: clamp(30px, 3.4vw, 48px); line-height: 1.2; } }
+  .avu-gallery-item { margin: 0; figcaption { margin-top: 8px; } }
+  &.image-gallery.avu-mosaic .avu-small { color: #f3d9d9; }
+
+  // Video tiles keep their media box
+  .avu-media.avu-video, .avu-media-wide.avu-video { video { position: absolute; inset: 0; } }
+  .avu-video.avu-media-wide { aspect-ratio: 16 / 9; }
+}
+
+// Search results restyle
+.avu-search-results {
+  .search-results { font-family: var(--v-sans); color: var(--v-ink); }
+  input[type='search'], input[name='query'] { border-radius: 0; border: 1px solid #767674; font-size: 18px; padding: 10px 14px; }
+  button[type='submit'] { background: var(--v-red); color: #fff; border-radius: 999px; border: 0; padding: 8px 18px; }
+  a { color: var(--v-ink); }
+  h3, h2 { font-family: var(--v-sans); font-weight: 500; font-size: 20px; }
+  input[type='checkbox'] { accent-color: var(--v-red); }
+}
+
+// Footer
+.avu-footer {
+  position: relative; overflow: hidden; color: #fff; font-family: var(--v-sans);
+  &.footer { background-color: transparent; padding-left: 0; padding-right: 0; }  // the red is on the two inner blocks, not on the footer box
+  // two full-width red blocks inside the footer, as on the live site: the columns with the arches, then the bottom links
+  .avu-footer-main { position: relative; overflow: hidden; background: var(--v-red); }
+  .avu-footer-base { background: var(--v-red); }
+  a { color: #fff; text-decoration: none; &:hover { text-decoration: underline; } }
+  .avu-footer-arches {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 304px; display: grid; grid-template-columns: 30.4% 36.4% 30.4%;
+    gap: 1.4%; pointer-events: none;
+    span { background: var(--v-red-band); border-radius: 260px 260px 0 0; }
+    span:first-child { margin-left: -14%; width: 114%; }
+    span:last-child { width: 114%; }
+    @media (max-width: 991.98px) { display: none; }
+  }
+  .avu-footer-top {
+    position: relative; display: grid; gap: 40px; padding-top: 56px; padding-bottom: 240px;
+    @media (min-width: 1200px) { grid-template-columns: 1fr auto; }
+    @media (max-width: 991.98px) { padding-bottom: 40px; }
+  }
+  .avu-footer-cols {
+    display: grid; gap: 32px 24px; grid-template-columns: repeat(2, 1fr);
+    @media (min-width: 768px) { grid-template-columns: repeat(3, 1fr); }
+    @media (min-width: 1200px) { grid-template-columns: repeat(6, 141px); }
+  }
+  .avu-footer-title { font-size: 16px; font-weight: 400; margin: 0 0 24px; font-family: var(--v-sans); color: #fff; }
+  .avu-footer-links {
+    font-size: 14px; line-height: 1.4;
+    ul { list-style: none; margin: 0; padding: 0; }
+    li, p { margin: 0 0 11px; }
+  }
+  .avu-footer-wordmark, .avu-footer-logo { font-family: var(--v-serif); font-size: 42px; line-height: 1; color: #fff; }
+  a.avu-footer-wordmark { display: block; width: fit-content; margin: 0; text-decoration: none; &:hover { color: #fff; text-decoration: underline; } }
+  .avu-footer-bottom { position: relative; padding-top: 28px; padding-bottom: 27px; background: var(--v-red); }
+  .avu-footer-bottom-links, .avu-footer-legal {
+    ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 27px; }
+    p { margin: 0; display: flex; flex-wrap: wrap; gap: 8px 27px; }
+  }
+  .avu-footer-bottom-links { font-size: 17px; font-weight: 600; margin-bottom: 16px; }
+  .avu-footer-legal { font-size: 16px; margin-bottom: 24px; }
+  .avu-footer-copy { font-size: 13px; margin: 0; }
+}
+
+// Gallery mosaic (3-2-3) and story slider
+.avu {
+  .avu-mosaic {
+    display: grid; gap: 20px; grid-template-columns: repeat(6, 1fr);
+    > * { grid-column: span 2; }
+    > :nth-child(4), > :nth-child(5) { grid-column: span 3; }
+    @media (max-width: 767.98px) { grid-template-columns: 1fr 1fr; > *, > :nth-child(4), > :nth-child(5) { grid-column: span 1; } }
+    .avu-media { aspect-ratio: auto; height: 100%; min-height: 220px; }
+  }
+  .avu-story { background: var(--v-light); }
+}
+
+// PlaceSlider: the live map band (serif heading, red active card)
+.avu.place-slider {
+  --place-active-bg: var(--v-red);
+  background: #fff;
+  .place-slider__intro { max-width: 1440px; margin: 0 auto; padding: 52px 40px 36px; align-items: start; }
+  .place-slider__heading { font-family: var(--v-serif, 'Source Serif 4', Georgia, serif); font-size: 56px; font-weight: 400; line-height: 1.1; color: var(--v-ink); @media (max-width: 767.98px) { font-size: 40px; } }
+  .place-slider__text { font-size: 20px; line-height: 1.4; color: var(--v-ink); }
+  .place-slider__link { padding: 10px 14px; border-radius: 999px; background: var(--v-red); color: #fff; font-size: 16px; text-decoration: none; &:hover { background: var(--v-red-band); } }
+  .place-slider__title { font-family: 'Source Sans 3', 'Source Sans Pro', sans-serif; }
+}
+
+// Gallery band (CtaBanner / HeroBanner Gallery): heading + pill left, text + one large photo + a row of thumbnails right
+.avu .avu-gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 40px; align-items: start;
+  @media (max-width: 767.98px) { grid-template-columns: 1fr; } }
+.avu .avu-gallery-head .avu-btn-group { margin-top: 2.5rem; }
+.avu .avu-gallery-body .avu-lead { margin-bottom: 38px; }
+.avu .avu-gallery-main, .avu .avu-gallery-thumb { overflow: hidden; border-radius: 12px;
+  img { display: block; width: 100%; height: 100%; object-fit: cover; } }
+.avu .avu-gallery-main { aspect-ratio: 662 / 372; }
+.avu .avu-gallery-thumbs { display: grid; grid-template-columns: repeat(var(--thumbs, 3), 1fr); gap: 20px; margin-top: 26px; }
+.avu .avu-gallery-thumb { aspect-ratio: 207 / 156; }
+
+// Right-column cards (CtaBanner ImageLeftCard, PromoCta ArticleCard): on the live site each card IS its own half-width band in the
+// right column (x 723, 663 wide at 1425; 20px apart), so the component box is the card's box, with no band padding around it
+@media (min-width: 992px) {
+  .avu.avu-image-left-card, .avu.avu-article-card {
+    flex: none; width: auto; max-width: 663px; padding: 0; margin: 0 40px 20px calc(50% + 3px);
+    .avu-wrap { padding: 0; margin: 0; max-width: none; }
+    .avu-right { margin-left: 0; }
+    .avu-article-card { max-width: none; }
+  }
+}
+
+// Overlay card (Hero / PromoCta CardRight): a full-bleed photo, 900px high at 1425, on #eaeaea, with a rounded white card at 90%
+// inside its lower right corner (453 wide, 40px padding, 40px from the bottom and the right)
+.avu.avu-overlay-card {
+  background: var(--v-light);
+  // the site's "Clean background" style (Styles parameter) puts the band on white, as on pages whose bands are white
+  &.container-clean-background { background: #fff; }
+  .avu-overlay-media { aspect-ratio: auto; max-height: none; height: min(900px, 63vw); }
+  @media (min-width: 992px) {
+    .avu-overlay-wrap { position: absolute; left: 0; right: 0; bottom: 40px; }
+    .avu-overlay-box { margin: 0 0 0 auto; max-width: 453px; padding: 40px; border-radius: 12px; background: rgba(255, 255, 255, 0.9); }
+  }
+}
+
+// ParallaxBanner Dark: the whole band is dark on the live site (heading, text and the inset photo all on #111111)
+.avu.parallax-banner.avu-stack.avu-band-dark {
+  background: var(--v-ink); color: #fff;
+  .avu-stack-media { background: none; padding-bottom: 80px; }
+}
+
+// the layout's <footer> region keeps no colour of its own under this footer: the red is on the footer's two inner blocks
+footer:has(> * > .avu-footer), footer:has(> .avu-footer) { background-color: transparent; }
+
+// ThreeColumnCta Feature: heading left / intro right, then the large photo (497 wide, 12px corners) left and white row cards
+// (220px photo left, 663 wide) right, on the #eaeaea band
+.avu.three-column-cta.avu-feature {
+  .avu-feature-head, .avu-feature-body { display: grid; gap: 24px 60px; @media (min-width: 992px) { grid-template-columns: 1fr 1fr; } }
+  .avu-feature-head { margin-bottom: 40px; .avu-h-section { margin: 0; } .avu-lead { font-size: 18px; p { margin: 0; } } }
+  .avu-feature-body { align-items: center; }
+  .avu-feature-photo { .avu-media { aspect-ratio: 497 / 332; max-width: 497px; img { width: 100%; height: 100%; object-fit: cover; } } }
+  .avu-rows { gap: 20px; }
+  .avu-feature-card { background: #fff; .avu-media { min-height: 240px; } .avu-row-card-body { padding: 32px; } }
+}
+
+// TwoColumnCta WithIntro: intro left, two #eaeaea row cards right (663 wide, 220px photo, 12px corners)
+.avu.two-column-cta.avu-with-intro {
+  .avu-two-split { display: grid; gap: 32px 60px; @media (min-width: 992px) { grid-template-columns: 1fr 1fr; align-items: start; } }
+  .avu-rows { gap: 20px; }
+  .avu-row-card .avu-media { min-height: 220px; }
+  .avu-row-card-body { padding: 32px; }
+}
+
+// ThreeColumnCta Story (live "Financial aid" band): left heading, button, 497px photo; right 663px photo, text, pull quote, two
+// white text cards
+.avu.three-column-cta.avu-story, .avu .avu-story {
+  &.avu-wrap { display: grid; gap: 40px 60px; @media (min-width: 992px) { grid-template-columns: 1fr 1fr; align-items: start; } }
+  .avu-story-left { display: flex; flex-direction: column; align-items: flex-start; gap: 40px; .avu-h-section { margin: 0; } }
+  .avu-story-photo { width: 100%; max-width: 497px; margin-top: 56px; aspect-ratio: 497 / 332; img { width: 100%; height: 100%; object-fit: cover; } }
+  .avu-story-right { display: flex; flex-direction: column; gap: 32px; }
+  .avu-story-feature { aspect-ratio: 663 / 441; img { width: 100%; height: 100%; object-fit: cover; } }
+  .avu-story-quote { margin: 0; padding-left: 28px; border-left: 4px solid #d5d5d4; p { margin: 0; font-family: var(--v-serif); font-style: italic; font-size: clamp(22px, 2.1vw, 30px); line-height: 1.3; } }
+  .avu-story-cards { gap: 20px; }
+  .avu-story-card { background: #fff; border-radius: 12px; padding: 32px; }
+}
+
+// ThreeColumnCta News (live "Nerd Nation"): three 3:2 photos (gap 20), then four cards: photo on top, #eaeaea body, red kicker
+.avu.three-column-cta.avu-news {
+  .avu-intro-split { max-width: none; margin-bottom: 0; @media (min-width: 992px) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 60px; > * { grid-column: 1; } > :not(h2):not(.avu-eyebrow) { grid-column: 2; grid-row: 1 / span 3; } } }
+  .avu-news-photos { display: grid; gap: 20px; margin: 40px 0 36px; @media (min-width: 768px) { grid-template-columns: repeat(3, 1fr); }
+    .avu-media { aspect-ratio: 3 / 2; img { width: 100%; height: 100%; object-fit: cover; } } }
+  .avu-news-cards { display: grid; gap: 20px; grid-template-columns: repeat(2, 1fr); @media (min-width: 992px) { grid-template-columns: repeat(4, 1fr); } }
+  .avu-news-card { background: #eaeaea; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column;
+    .avu-media { aspect-ratio: 4 / 3; img { width: 100%; height: 100%; object-fit: cover; } }
+    .avu-card-body { padding: 32px; }
+    .avu-h-card { margin: 0; font-size: 20px; } }
+  .avu-news-kicker { margin: 0 0 8px; color: var(--v-red); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+}
+
+// ThreeColumnCta Featured (live "Civic engagement"): intro left, centred; right: first card full width (4:3), two cards below
+.avu.three-column-cta.avu-featured, .avu .avu-featured {
+  &.avu-wrap { display: grid; gap: 40px 60px; @media (min-width: 992px) { grid-template-columns: 1fr 1fr; align-items: center; } }
+  .avu-featured-intro { margin: 0; }
+  .avu-news-kicker { margin: 0 0 8px; color: var(--v-red); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  .avu-featured-cards { display: grid; gap: 20px; grid-template-columns: 1fr 1fr; > :first-child { grid-column: 1 / -1; } }
+  .avu-news-card { background: #fff; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column;
+    .avu-media { aspect-ratio: 4 / 3; img { width: 100%; height: 100%; object-fit: cover; } }
+    .avu-card-body { padding: 32px; } .avu-h-card { margin: 0 0 12px; font-size: 20px; } }
+}

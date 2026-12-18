@@ -9,10 +9,13 @@
 export function measureBand(idx) {
   const el = document.querySelector(`[data-hsec="${idx}"]`); const vw = window.innerWidth;
   const clean = (t) => (t || "").replace(/\s+/g, " ").trim();
-  const parse = (c) => { const m = String(c).match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number); return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 }; };
+  // any CSS colour (oklab, oklch, color(), hsl...) is resolved to rgba by the browser through a 1x1 canvas before parsing
+  const toRgba = (c) => { if (/^rgba?\(/.test(String(c))) return c; try { const x = document.createElement("canvas").getContext("2d"); x.clearRect(0, 0, 1, 1); x.fillStyle = "#000"; x.fillStyle = c; x.fillRect(0, 0, 1, 1); const d = x.getImageData(0, 0, 1, 1).data; return `rgba(${d[0]}, ${d[1]}, ${d[2]}, ${+(d[3] / 255).toFixed(3)})`; } catch { return c; } };
+  const parse = (c) => { const m = String(toRgba(c)).match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number); return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 }; };
   const hex = (c) => { const p = typeof c === "string" ? parse(c) : c; if (!p) return null; return "#" + [p.r, p.g, p.b].map((x) => Math.round(x).toString(16).padStart(2, "0")).join(""); };
   const num = (v) => Math.round((parseFloat(v) || 0) * 10) / 10;
-  const vis = (e) => { const r = e.getBoundingClientRect(), cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.display !== "none" && cs.visibility !== "hidden" && parseFloat(cs.opacity) !== 0; };
+  // visible = more than 1px each way: screen-reader-only controls (sr-only, clipped to 1px) are not part of the look
+  const vis = (e) => { const r = e.getBoundingClientRect(), cs = getComputedStyle(e); return r.width > 1 && r.height > 1 && cs.display !== "none" && cs.visibility !== "hidden" && parseFloat(cs.opacity) !== 0; };
   const solid = (e) => { for (let n = e; n; n = n.parentElement) { const c = parse(getComputedStyle(n).backgroundColor); if (c && c.a > 0.05) return hex(c); } return "#ffffff"; };
   const ownBg = (e) => { const c = parse(getComputedStyle(e).backgroundColor); return c && c.a > 0.05 ? hex(c) : null; };
   const urlOf = (v) => { const m = String(v).match(/url\(\s*(["']?)(.*?)\1\s*\)/); if (!m) return null; try { return new URL(m[2], location.href).href; } catch { return m[2]; } };
@@ -32,7 +35,7 @@ export function measureBand(idx) {
     if (/^H[1-6]$/.test(tag)) role = "heading";
     else if (tag === "IMG" || tag === "PICTURE" || (tag.toUpperCase() === "SVG" && r.width > 60)) role = "image";
     else if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) role = "field";
-    else if (tag === "BUTTON" || (tag === "A" && (ownBg(e) || parseFloat(getComputedStyle(e).borderTopWidth) > 0 || /btn|button|cta/i.test(e.className)))) role = "button";
+    else if (tag === "BUTTON" || (tag === "A" && (ownBg(e) || parseFloat(getComputedStyle(e).borderTopWidth) > 0 || String(e.className).split(/\s+/).some((t) => !/^(group|peer)\//.test(t) && /btn|button|cta/i.test(t))))) role = "button";
     else if (tag === "A" && clean(e.textContent)) role = "link";
     else if (/^(P|LI|SPAN|DIV|LABEL|DT|DD|BLOCKQUOTE)$/.test(tag) && direct(e) && !e.closest("a,button,h1,h2,h3,h4,h5,h6")) role = "text";
     if (!role) continue;

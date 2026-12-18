@@ -1,0 +1,22 @@
+/* stylelint-disable value-keyword-case */
+@import 'https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:opsz,wght@8..60,300..600&display=swap';
+
+.site-basic {
+  --font-family: 'Open Sans', Helvetica, Verdana, Tahoma, sans-serif;
+}
+
+.site-financial {
+  --font-family: 'Source Sans 3', Helvetica, Arial, sans-serif;
+}
+
+.site-services {
+  --font-family: 'Epilogue', Helvetica, Arial, sans-serif;
+}
+
+// Andrew Vieauniversity: Source Sans 3 body, Source Serif 4 headings (substitute for the live site's licensed display serif)
+.site-andrew-vieauniversity {
+  --font-family: 'Source Sans 3', Helvetica, Arial, sans-serif;
+  --font-family-heading: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+
+  h1, h2, h3:not(.navigation-title *), .heading-serif { font-family: var(--font-family-heading); font-weight: 400; letter-spacing: -0.01em; }
+}

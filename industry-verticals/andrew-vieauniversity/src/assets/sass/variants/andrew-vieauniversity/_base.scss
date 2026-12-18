@@ -1,0 +1,133 @@
+// AndrewVieauniversity client variants: shared tokens and building blocks.
+// Colours, sizes and paddings are the measured values from the prospect's pages (sections*.json, 1425px viewport).
+.avu {
+  --v-red: #8c1515;          // buttons, eyebrows, red cards
+  --v-red-band: #7a0000;     // red bands
+  --v-ink: #111111;          // headings, body text, dark bands
+  --v-muted: #585754;        // card text
+  --v-light: #eaeaea;        // light bands and card backgrounds
+  --v-dark-card: #191919;    // cards on dark bands
+  --v-on-dark-muted: #ababa9;
+  --v-serif: var(--font-family-heading, 'Source Serif 4', Georgia, serif);
+  --v-sans: var(--font-family, 'Source Sans 3', Helvetica, Arial, sans-serif);
+  --v-gutter: 40px;
+
+  position: relative;
+  color: var(--v-ink);
+  font-family: var(--v-sans);
+  font-size: 20px;
+  line-height: 1.5;
+
+  @media (max-width: 991.98px) { --v-gutter: 20px; font-size: 18px; }
+
+  p { margin: 0 0 1em; }
+  a { color: inherit; }
+  img { max-width: 100%; height: auto; display: block; }
+
+  .avu-wrap { max-width: 1425px; margin: 0 auto; padding: 0 var(--v-gutter); }
+  .avu-narrow { max-width: 900px; margin-left: auto; margin-right: auto; }
+
+  // Right-hand column (the live site's content column next to a sticky heading).
+  .avu-right { @media (min-width: 992px) { margin-left: calc(50% + 12px); } }
+
+  // Type scale
+  .avu-h-display {
+    font-family: var(--v-serif); font-weight: 400; font-size: clamp(44px, 5.6vw, 80px); line-height: 1.08;
+    letter-spacing: -0.01em; margin: 0 0 24px;
+  }
+  .avu-h-section {
+    font-family: var(--v-serif); font-weight: 400; font-size: clamp(34px, 3.85vw, 54.6px); line-height: 1.12;
+    letter-spacing: -0.01em; margin: 0 0 20px;
+  }
+  .avu-h-sub { font-family: var(--v-serif); font-weight: 400; font-size: clamp(28px, 2.5vw, 35.3px); line-height: 1.2; margin: 0 0 16px; }
+  .avu-h-card { font-family: var(--v-sans); font-weight: 500; font-size: 20px; line-height: 1.3; margin: 0 0 8px; }
+  .avu-eyebrow {
+    font-family: var(--v-sans); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--v-red); margin: 0 0 8px;
+  }
+  .avu-lead { font-size: 20px; line-height: 1.5; p:last-child { margin-bottom: 0; } }
+  .avu-rich a { color: inherit; text-decoration: underline; text-underline-offset: 2px; &:hover { text-decoration: none; } }
+  .avu-small { font-size: 16px; color: var(--v-muted); }
+
+  // Buttons and links
+  .avu-btn {
+    display: inline-flex; align-items: center; gap: 8px; background: var(--v-red); color: #fff; border: 0; border-radius: 999px;
+    padding: 8px 14px; font-size: 16px; font-weight: 400; line-height: 1.5; text-decoration: none; margin-top: 8px;
+    &:hover, &:focus { background: #a31c1c; color: #fff; text-decoration: none; }
+  }
+  .avu-btn-group { display: flex; flex-wrap: wrap; gap: 16px; }
+  .avu-arrow-link {
+    display: inline-flex; align-items: center; gap: 8px; color: var(--v-ink); font-size: 20px; font-weight: 500; line-height: 1.3;
+    text-decoration: none;
+    &::after {
+      content: ''; width: 18px; height: 18px; flex: none; background: currentColor;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h12m-5-6 6 6-6 6' stroke='black' stroke-width='2' fill='none'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    &:hover { text-decoration: underline; }
+  }
+
+  // Bands
+  &.avu-band-light, .avu-band-light { background: var(--v-light); }
+  &.avu-band-dark, .avu-band-dark { background: var(--v-ink); color: #fff; .avu-arrow-link { color: #fff; } }
+  &.avu-band-red, .avu-band-red { background: var(--v-red-band); color: #fff; .avu-arrow-link { color: #fff; } }
+  &.avu-pad { padding-top: 64px; padding-bottom: 90px; }
+  &.avu-pad-sm { padding-top: 40px; padding-bottom: 48px; }
+
+  // Cards
+  .avu-card { background: var(--v-light); display: flex; flex-direction: column; height: 100%; }
+  .avu-card-body { padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .avu-band-light & .avu-card, &.avu-band-light .avu-card { background: #fff; }
+  .avu-media { aspect-ratio: 4 / 3; overflow: hidden; background: #d5d5d4; img, video { width: 100%; height: 100%; object-fit: cover; } }
+  .avu-media-square { aspect-ratio: 1 / 1; }
+  .avu-media-wide { aspect-ratio: 16 / 9; }
+
+  // Grids
+  .avu-grid { display: grid; gap: 24px; }
+  .avu-grid-2 { @media (min-width: 768px) { grid-template-columns: repeat(2, 1fr); } }
+  .avu-grid-3 { @media (min-width: 768px) { grid-template-columns: repeat(3, 1fr); } }
+  .avu-grid-4 { @media (min-width: 768px) { grid-template-columns: repeat(2, 1fr); } @media (min-width: 1200px) { grid-template-columns: repeat(4, 1fr); } }
+
+  // Section intro (Intro* fields)
+  .avu-intro { margin-bottom: 40px; max-width: 900px; .avu-lead { margin-bottom: 8px; } }
+  .avu-intro-center { text-align: center; margin-left: auto; margin-right: auto; }
+
+  // Video
+  .avu-video {
+    position: relative; overflow: hidden;
+    video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  }
+  .avu-video-toggle {
+    position: absolute; right: 16px; bottom: 16px; width: 44px; height: 44px; border-radius: 50%; border: 0;
+    background: rgba(0, 0, 0, 0.6); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+    &:hover, &:focus-visible { background: rgba(0, 0, 0, 0.85); }
+  }
+  // link to the original video (as the live tiles link to the original post), above the pause button
+  .avu-video-open {
+    position: absolute; right: 22px; bottom: 72px; width: 32px; height: 32px; border-radius: 50%;
+    background: rgba(0, 0, 0, 0.6); color: #fff; display: inline-flex; align-items: center; justify-content: center;
+    &:hover, &:focus-visible { background: rgba(0, 0, 0, 0.85); color: #fff; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  }
+  .avu-video-edit, .avu-video-empty {
+    font-size: 14px; background: #fff8e1; color: #111; padding: 6px 10px;
+  }
+  .avu-video-edit { position: absolute; left: 12px; top: 12px; z-index: 2; }
+  .avu-video-label { font-weight: 700; }
+
+  // Stacked media: inset picture/video with 12px corners; the band colour runs behind its top half (--v-band-bg).
+  .avu-stack-media {
+    padding: 0 var(--v-gutter); background: linear-gradient(to bottom, var(--v-band-bg, transparent) 55%, transparent 55%);
+    > * { border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 9; max-height: 100vh; width: 100%; }
+    img, video { width: 100%; height: 100%; object-fit: cover; }
+  }
+  // the band colour behind the heading is an empty full-width layer (as on the live site), not a box around the text
+  .avu-stack-head {
+    padding: 128px 0 48px; text-align: center; position: relative; z-index: 0;
+    &::before { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background: var(--v-band-bg, transparent); z-index: -1; }
+  }
+  &.avu-stack { overflow: hidden; }
+  &.avu-stack { background: transparent; color: var(--v-ink); }
+  &.avu-stack.avu-band-red { --v-band-bg: var(--v-red-band); }
+  &.avu-stack.avu-band-dark { --v-band-bg: var(--v-ink); }
+  &.avu-stack.avu-band-red .avu-stack-head, &.avu-stack.avu-band-dark .avu-stack-head { color: #fff; }
+}

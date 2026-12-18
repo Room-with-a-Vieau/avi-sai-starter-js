@@ -1,0 +1,36 @@
+# Client Brand Theme: Andrew Vieauniversity (look modelled on https://www.stanford.edu/)
+client:
+  name: "Andrew Vieauniversity"
+  sourceUrl: "https://www.stanford.edu/"
+  extractedAt: "2026-12-18"
+  extractedBy: "site-scraper.mjs + header-styles.mjs + section-capture.mjs"
+colors:
+  primary: "#8c1515"            # cardinal red: buttons, header band, red section backgrounds
+  primaryForeground: "#ffffff"
+  secondary: "#111111"          # dark stat panels and dark bands
+  secondaryForeground: "#ffffff"
+  accent: "#820000"             # darker red (footer, hover)
+  accentForeground: "#ffffff"
+  background: "#ffffff"
+  foreground: "#111111"
+  muted: "#eaeaea"              # grey alternate bands and cards
+  mutedForeground: "#4d4f53"
+  headerBackground: "#8c1515"
+  headerForeground: "#ffffff"
+  footerBackground: "#8c1515"
+  footerForeground: "#ffffff"
+  border: "#eaeaea"
+  ring: "#8c1515"
+  extra: ["#191919 (dark cards)"]
+typography:
+  headingFamily: "Source Serif 4 (substitute for the proprietary 'edict' display serif)"
+  headingWeight: "400"
+  bodyFamily: "Source Sans 3"
+  bodyWeight: "400"
+  googleFontsUrl: "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@300;400;500&display=swap"
+  scale: { hero: "80px", h1: "80px", h2: "54.6px", h3: "20px", body: "20px", small: "14px" }
+  headingTransform: "none"
+  letterSpacing: "-0.01em on display headings"
+  lineHeight: "1.1 headings, 1.5 body"
+spacing: { density: "airy", sectionGap: "128px", containerMaxWidth: "1345px", containerPadding: "40px" }
+shape: { borderRadius: "16px", buttonRadius: "9999px (pill)", cardRadius: "20px", imageRadius: "16px", shadowStyle: "none", borderStyle: "none" }
